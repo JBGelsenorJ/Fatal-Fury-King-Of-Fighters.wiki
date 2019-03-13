@@ -38,7 +38,7 @@ This game was developed by a side brunch of SNK called Alpha Denshi (later ADK) 
 
 ## Technical profile
 
-These are the specifications for both NEO GEO AES
+These are the specifications for the NEO GEO AS:
 
 <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/800px-Neo-Geo-AES-Console-Set.png" width="500" class="center">
 
@@ -126,8 +126,9 @@ These are the specifications for both NEO GEO AES
 </table>
 
 <ul><li>the resolution of this console depended of the televison system that was used </li>
-<ul><li> **NTSC(America and Japan):** 59.599 frames/second  </li>
-<li> **PAL(Erope):** 50.429 frames/second  </li>
+<ul><li> 
+<b>NTSC(America and Japan):</b> 59.599 frames/second</li>
+<li> <b>PAL(Erope):</b> 50.429 frames/second  </li>
 </ul>
 </ul>
 
