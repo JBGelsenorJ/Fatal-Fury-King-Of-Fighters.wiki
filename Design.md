@@ -28,23 +28,23 @@
 <li><a href="#michael-max">Michael Max</a></li>
 <li><a href="#duck-king">Duck King</a></li>
 <li><a href="#tung-fu-rue">Tung Fu Rue</a></li>
-</al>
+</ul>
 <li><a href="#phase-2">Phase 2</a></li>
-<al>
+<ul>
 <li><a href="#hwa-jai">Hwa Jai</a></li>
-</al>
+</ul>
 <li><a href="#phase-3">Phase 3</a></li>
-<al>
+<ul>
 <li><a href="#raiden">Raiden</a></li>
-</al>
-<li><a href="#phase-4">Phase 4</a></li>
-<al>
+</ul>
+<lu><a href="#phase-4">Phase 4</a></li>
+<ul>
 <li><a href="#billy-kane">Billy Kane</a></li>
-</al>
+</ul>
 <li><a href="#final-phase">Final Phase</a></li>
-<al>
+<ul>
 <li><a href="#geese-howard">Geese Howard</a></li>
-</al>
+</ul>
 </ul>
 <li><a href="#gameplay">Gameplay</a></li>
 <ul>
