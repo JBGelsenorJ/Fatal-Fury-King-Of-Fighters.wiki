@@ -80,15 +80,24 @@ These are the specifications for both NEO GEO AES and NEO GEO MVS
 </td>
 <td>
 </ul>
-<li>Resolution: 320X224 (normally used only the centermost 304px)</li>
-<li>Color Palette: 65,536</li>
-<li>Maximum  colors on-screen: 4096</li>
-<li>Maximum sprites on-screen: 380</li>
-<li>Minimum sprite size: 1X2</li>
-<li>Maximum sprite size: 16X512</li>
-<li>Background layers: 0 </li>
-<li>Aspect ratio: 4:3</li>
-<li>A/V output: RF, composite video, RGB (with separate 21 pin SCART cable FCG-9)</li>
+<li>Resolution: 
+320X224 (normally used only the centermost 304px)</li>
+<li>Color
+ Palette: 65,536</li>
+<li>Maximum 
+colors on-screen: 4096</li>
+<li>Maximum
+ sprites on-screen: 380</li>
+<li>Minimum
+ sprite size: 1X2</li>
+<li>Maximum 
+sprite size: 16X512</li>
+<li>Background 
+layers: 0 </li>
+<li>Aspect
+ ratio: 4:3</li>
+<li>A/V output:
+ RF, composite video, RGB (with separate 21 pin SCART cable FCG-9)</li>
 </ul>
 </td>
 <td>
