@@ -1,1 +1,1 @@
-Fatal Fury King of fighters is a fighting videogame developed and published by SNK originally in 1991 for NEO GEO arcade machine’s and not too much later for the home console
+ Fatal Fury King of fighters is a fighting videogame developed and published by SNK originally in 1991 for SNK's NEO GEO arcade machine MVS and not too much later for the homonym home console NEO GEO AES.
