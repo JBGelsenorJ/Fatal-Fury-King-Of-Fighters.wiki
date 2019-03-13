@@ -121,6 +121,8 @@ for a relatively easy win.  Each character is detailed below.
 
 ### _Richard Meyer:_
 
+![1000](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-richard.png)
+
 **_Fighting style:_**
 A deceptive Capoeira fighter, Richard can be a bit confusing the first few times you face him. He kicks at you from handstands and while hanging from the ceiling, and will leap at you in a spinning flurry of 
 outstretched legs. He also crouches frequently for low kicks.  
