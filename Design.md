@@ -138,6 +138,8 @@ One particular trick of Richard's is to hit a handstand and just stay there, las
 
 ### _Michael Max:_
 
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-michael.png)
+
 **_Fighting style:_**
 Probably the easiest CPU enemy to beat, Michael Max is a mean looking boxer who takes you on by the seashore.  Michael's standing punches are fast and damaging and he has his own version of Joe Higashi's Hurricane Upper (the perhaps more accurately named Tornado Upper).
 
@@ -149,6 +151,8 @@ One word of warning:  don't try to get in Michael's face and match him blow for 
 
 ### _Duck King:_
 
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-duck.png)
+
 **_Fighting style:_**
 Duck King, is one of the most balanced enemies. His offense consists mostly of spinning and flying kicks, a sliding kick from the ground, and a powerful aerial rolling body attack. 
 
@@ -159,16 +163,28 @@ His main weakness is his jump-in kick; it doesn't knock you back if it catches y
 More dangerous is Duck's rolling body attack; it is pretty much invulnerable.  Once blocked, Duck will bounce off you into the back row (or the front row, if you're fighting in the back one).  The second Duck bounces off your guard, hit the attack button to follow him into his new row.  Most likely, your row-switch attack will hit, and can be followed up by a quick crouching punch.
 
 ### _Tung Fu Rue:_
+
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-tung.png)
+
 ### Phase 2
 ### _Hwa Jai:_
+
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-hwa.png)
+
 ### Phase 3
 ### _Raiden:_
+
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terri-vs-raiden.png)
+
 ### Phase 3
 ### _Billy Kane:_
+
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-billy.png)
+
 ### Final phase
 ### _Geese Howard:_
 
-
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-geese.png)
 
 ## Gameplay
 
