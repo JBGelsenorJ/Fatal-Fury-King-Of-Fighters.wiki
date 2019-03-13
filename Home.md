@@ -6,7 +6,7 @@ Fatal fury is a head-to-head fighting game released by SNK for arcade and home p
 *In our game there is not any Artificial Intelligence (AI) so we decided to create a PLAYERvsPLAYER mode instead of the original PLAYERvsCPU battle. The main difference is that you can play all the characters and choose the map where you fight.*
 
 
-![300](https://retrojuegos.files.wordpress.com/2007/02/garou1.jpg)
+![300](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/garou1.jpg)
 
 ### Members
 This project has been developed by:
