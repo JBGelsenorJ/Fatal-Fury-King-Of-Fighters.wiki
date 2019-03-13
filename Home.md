@@ -22,4 +22,5 @@ You can find all the information about our game on the following pages:
 4. [UI](User-interface)
 5. [Audio](Audio)
 6. [Art](Art)
-
+### References
+http://www.fightersgeneration.com/games/fatalfury.html
