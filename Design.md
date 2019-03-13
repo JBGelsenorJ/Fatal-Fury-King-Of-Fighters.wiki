@@ -37,7 +37,19 @@ Michael continues his training reaching practically superhuman levels, and in th
 
 **_Raiden:_**
 
-Raiden is a professional wrestler who made his debut on the SWF circuit. Known for his cruelty in the ring, he moved to Southtown after getting involved in illegal fights, and was eventually hired by Geese.
+Raiden is a professional wrestler who made his debut on the SWF circuit. Known for his cruelty on the ring, he moved to Southtown after getting involved in illegal fights, and was finally hired by Geese.
+
+**_Richard Meyer:_**
+
+He emigrated to the United States, settling in Southtown. It was here where he inaugurated Pao Pao Cafe, a nightclub that remembers his native country, Brazil. He sign in the tournament to promote the Pao Pao Cafe.
+
+**_Hwa Jai:_**
+
+He is a former champion of Muay Thai who was defeated by Joe Higashi. Hoping to improve his previously unbeatable technique, he perfected Joe's Tiger Kick to create his own Dragon Kick.
+
+**_Geese Howard:_**
+
+He is the head of the most important criminal organization in South Town. He is responsible for the death of Jeff Bogard, whom he murders out of jealousy, when he realizes that Jeff will be the successor of the school of their teacher, Tung Fu Rue.
 
 
 
