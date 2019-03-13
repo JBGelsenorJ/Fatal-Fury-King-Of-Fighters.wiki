@@ -10,7 +10,12 @@
 <li><a href="#4-world-heroes">World Heroes</a></li>
 </ul>
 <li><a href="#technical-profile">Technical profile</a></li>
-<li><a href="#history-of-the-game">History of the game</a></li>
+<li><a href="#history-of-the-game-and-versions">History of the game</a></li>
+<ul>
+<li><a href="#history">History</a></li>
+<li><a href="#sequels">Sequels</a></li>
+<li><a href="#versions">Versions</a></li>
+</ul>
 </ul>
 
 ## Genre
@@ -133,4 +138,69 @@ These are the specifications for the NEO GEO AS:
 </ul>
 
 
-## History of the game
+## History of the game and versions
+### History
+this game was designed by Takashi Nishiyama, the creator of the original Street Fighter, after developing this game he started to work for SNK, but later on he also quit to found his own company: Dimps. 
+Dimps is a development studio known for the Dragon Ball Z : Budokai saga for Playstation 2.
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/b2480c446ac6a2cc4c380f059c1075afc2a1dddb/WikiImages/Takashi.jpg?raw=true">
+
+> Takashi Nishiyama with Yoshiki Okamoto(producer of Street Fighter II) by the time they both work on two rival companies
+
+
+
+As we said before this game was done in parallel with Capcom's Street Fighter II, while this last one was focused on the combos system SNK tried to make a more history oriented game.
+
+Despite the fact that Fatal Fury didnt go very well on critics SNK has developed several sequels and spin offs throught the ages.
+### Sequels
+<ul>
+<li> <b>Fatal Fury 2 (1992)</b></li>
+<li> <b>Fatal Fury Special (updated version os Fatal Fury 2) (1992)</b> </li>
+<li> <b>Fatal Fury 3: Road to the Final Victory (1995)</b> </li>
+<li> <b>Real Bout Fatal Fury (1995)</b> </li>
+<li> <b>Real Bout Fatal Fury Special (improved version of RBFF) (1997)</b> </li>
+<li> <b>Real Bout Fatal Fury 2: The Newcomers (1998)</b> </li>
+<li> <b>Real Bout Fatal Fury Special: Dominated Mind (ported version of Fatal Fury Special for Playstation that never left Japan (1998)</b> </li>
+<li> <b>Fatal Fury: Wild Ambition (1999)</b> </li>
+<li> <b>Fatal Fury: 1st Contact (Neo Geo Pocket Color game based on RBFF 2) (1999)</b> </li>
+<li> <b>Fatal Fury: Mark of the Wolves (1999)</b> </li>
+</ul>
+Also is worth of mention that some of the characters of Fatal Fury have appeared on other games like:
+<i>Art of Fighting 2, SNK vs. Capcom: Card Fighters Clash, The King of Fighters '94 or TEKKEN 7.</i>
+
+### Versions
+<ul>
+<li> <b>Arcade: November 25 1991 </b></li>
+<li> <b>Neo Geo AES: December 20 1991 </b> </li>
+<li> <b>SuperFamicom/SNES <ul>
+<li>November 1992 Japan</li>
+<li>April 1993 NA</li>
+<li> 1993 EU</li>
+</ul></b> </li>
+<li> <b>Mega Drive/Genesis: <ul>
+<li>April 23 1993 Japan</li>
+<li>1993 NA </li>
+<li>1993 EU </li>
+</ul></b> </li>
+<li> <b>Sharp X68000: July 23 1993</b> </li>
+<li> <b>Neo-Geo CD: 
+<ul>
+<li>September 9 1994 Japan</li>
+<li> 1995 International </li>
+</ul></b> </li>
+<li> <b>Wii Virtual Console: 
+<ul>
+<li>September 21 2007 Japan </li>
+<li> October 5 2007 PAL </li>
+<li> October 8 2007 NA </li>
+</ul></b> </li>
+<li> <b>Playstation Network (PS3): December 21 2010</b> </li>
+<li> <b>Playstation 4: 
+<ul>
+<li>December 15 2016 International </li>
+<li> January 12 2017 NA </li>
+</ul></b> </li>
+<li> <b>Xbox One: March 23 2017</b> </li>
+<li> <b>Nintendo Switch: April 20 2017 </b> </li>
+<li> <b>Neo Geo Mini: December 3 2018</b> </li>
+</ul>
