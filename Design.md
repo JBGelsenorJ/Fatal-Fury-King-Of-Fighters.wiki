@@ -3,8 +3,8 @@
 <ul>
 <li><a href="#narrative-structure">Narrative Structure</a></li>
 <ul>
-<li><a href="game-backgroud">Game Background</a></li>
-
+<li><a href="#game-backgroud">Game Background</a></li>
+<li><a href="#character-biography">Characters Biography</a></li>
 
 </ul>
 </ul>
@@ -20,7 +20,7 @@ However, the road will not be easy. Geese Howard, in his effort to stay on top, 
 
 
 ![300](https://www.culturaneogeo.com/reviews/ffury/fatfury1intro-classicterry.jpg)
-
+### **_Characters biography:_**
 **_Terry Bogard:_**
 
 ![300](https://www.culturaneogeo.com/reviews/fatal%20fury%203/rev/terry1_faf.jpg)
