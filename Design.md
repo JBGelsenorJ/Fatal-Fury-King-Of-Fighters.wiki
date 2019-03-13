@@ -1,6 +1,17 @@
-## Design
-### Narrative Structure
-**_Game Background:_**
+# Design
+## Content
+<ul>
+<li><a href="#narrative-structure">Narrative Structure</a></li>
+<ul>
+<li><a href="game-backgroud">Game Background</a></li>
+
+
+</ul>
+</ul>
+
+## Narrative Structure
+
+### **_Game Background:_**
 
 Years ago, the city of Southtown was experiencing an unprecedented splendor, until a mysterious young man related to organized crime came with his gang, filling the streets with criminals and becoming the city in one of the most dangerous cities in the world. Some people rebelled against Geese; Jeff Bogard, father of Terry and Andy, died during the battle with the villain. 
 Now both brothers, with the help of their best friend and Muay Thai wrestling champion, Joe Higashi, will revenge Jeff and restore peace to help the people of the city.
