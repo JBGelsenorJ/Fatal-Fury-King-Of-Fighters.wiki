@@ -10,6 +10,7 @@
 <li><a href="#4-world-heroes">World Heroes</a></li>
 </ul>
 <li><a href="#technical-profile">Technical profile</a></li>
+<li><a href="#history-of-the-game">History of the game</a></li>
 </ul>
 
 ## Genre
@@ -34,3 +35,5 @@ Done by the same studio as Fatal Fury, SNK. This game was released almost a year
 <img src="http://www.fightersgeneration.com/nf3/game/worldheroes-logo-white.png" width="500">
 
 ## Technical profile
+
+## History of the game
