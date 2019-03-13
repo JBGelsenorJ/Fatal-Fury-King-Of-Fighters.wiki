@@ -113,6 +113,58 @@ He is the head of the most important criminal organization in South Town. He is 
 At the begining of the game, the player have to choose on of the three playable characters (Terry Bogard, Andy Bogard or Joe Higashi). Then the game lets you pick your first opponent and beat them in that order: Richard Meyer, Michael Max, Duck King or Tung Fu Rue. The cycle starts on the opponent that you pick first, so your next opponents will be in that order.
 Next three battles will be against Hwa Jai, Raiden and Billy Kane in that order, then you will fight the final boss, Geese Howard.
 
+Most of the bad guys in the game are unbalanced; they are for the most 
+part very strong, but have weaknesses that the clever player can exploit 
+for a relatively easy win.  Each character is detailed below.
+
+### Phase 1
+
+### _Richard Meyer:_
+
+**_Fighting style:_**
+A deceptive Capoeira fighter, Richard can be a bit confusing the first few times you face him. He kicks at you from handstands and while hanging from the ceiling, and will leap at you in a spinning flurry of 
+outstretched legs. He also crouches frequently for low kicks.  
+
+**_Weakness:_**
+Once you get used to his tactics, he's really not so tough. His jump-in pinwheel kick can be blocked into a throw with little effort, and most of his regular moves can be stuffed with simple standing A punches. 
+If you're playing as Joe, try to punish Richard with a series of sliding knees. Do it until Richard gets the message and rights himself. If you are Terry or Andy, crouching punches work reasonably well.
+As a general rule, Richard is a victim for rushing moves like the Zaneiken, Burning Knuckle, or Slash Kick.  You can use these almost anytime Richard is on the ground and at a distance from you.
+
+**_Strength:_**
+Take care of his crouching kicks. When he jumps up and grabs the ceiling, don't try for a counter unless you are out of his range; from there, a fireball is your best bet.
+One particular trick of Richard's is to hit a handstand and just stay there, lashing his legs out continuously.  This tactic negates your ability to throw him and makes standing moves difficult. 
+
+### _Michael Max:_
+
+**_Fighting style:_**
+Probably the easiest CPU enemy to beat, Michael Max is a mean looking boxer who takes you on by the seashore.  Michael's standing punches are fast and damaging and he has his own version of Joe Higashi's Hurricane Upper (the perhaps more accurately named Tornado Upper).
+
+**_Weakness:_**
+His attacks are easy to avoid. All you have to do is jump in on Michael with a kick, then follow up with a crouching strike. Rinse, repeat.  If you're using Joe, the sliding knee should again give you an especially easy time of it. None of the characters should have too much trouble.
+
+**_Strength:_**
+One word of warning:  don't try to get in Michael's face and match him blow for blow unless your blocking game is very good. His punches are as fast or faster than anything the player characters can put together.  It's also very hard to get a throw in on him. 
+
+### _Duck King:_
+
+**_Fighting style:_**
+Duck King, is one of the most balanced enemies. His offense consists mostly of spinning and flying kicks, a sliding kick from the ground, and a powerful aerial rolling body attack. 
+
+**_Weakness:_**
+His main weakness is his jump-in kick; it doesn't knock you back if it catches you on the ground, so even if you fail to block it, you can counter easily.  Your best counter is a throw, if Duck lands close enough.  Once knocked down, Duck can be victimized by a long range B attack as he stands up.  
+
+**_Strength:_**
+More dangerous is Duck's rolling body attack; it is pretty much invulnerable.  Once blocked, Duck will bounce off you into the back row (or the front row, if you're fighting in the back one).  The second Duck bounces off your guard, hit the attack button to follow him into his new row.  Most likely, your row-switch attack will hit, and can be followed up by a quick crouching punch.
+
+### _Tung Fu Rue:_
+### Phase 2
+### _Hwa Jai:_
+### Phase 3
+### _Raiden:_
+### Phase 3
+### _Billy Kane:_
+### Final phase
+### _Geese Howard:_
 
 
 
