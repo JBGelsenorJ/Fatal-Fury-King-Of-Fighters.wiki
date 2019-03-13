@@ -104,7 +104,14 @@ He is a former champion of Muay Thai who was defeated by Joe Higashi. Hoping to 
 ![300](https://www.culturaneogeo.com/reviews/fatal%20fury%203/rev/geese_faf.jpg)
 
 He is the head of the most important criminal organization in South Town. He is responsible for the death of Jeff Bogard, whom he murders out of jealousy, when he realizes that Jeff will be the successor of the school of their teacher, Tung Fu Rue.
+
 ## Analysis of each level
+
+At the begining of the game, the player have to choose on of the three playable characters (Terry Bogard, Andy Bogard or Joe Higashi). Then the game lets you pick your first opponent and beat them in that order: Richard Meyer, Michael Max, Duck King or Tung Fu Rue. The cycle starts on the opponent that you pick first, so your next opponents will be in that order.
+Next three battles will be against Hwa Jai, Raiden and Billy Kane in that order, then you will fight the final boss, Geese Howard.
+
+mirar este link: [https://gamefaqs.gamespot.com/neo/582037-fatal-fury/faqs/16445](https://gamefaqs.gamespot.com/neo/582037-fatal-fury/faqs/16445)
+
 
 ## Gameplay
 
