@@ -1,1 +1,45 @@
 ## Design
+### Narrative Structure
+**_Game Background:_**
+
+Years ago, the city of Southtown had experienced an unprecedented splendor, until a mysterious young man related to organized crime came to this town with his gang, filling the streets with criminals and becoming the city in one of the most dangerous cities in the world. Some people rebelled against Geese, Jeff Bogard, father of Terry and Andy, who died during the battle with the villain. 
+Now both brothers, with the help of their best friend and Muay Thai wrestling champion, Joe Higashi, together they will revenge Jeff and restore peace to help the people of the city.
+
+However, the road will not be easy. Geese Howard, in his effort to stay on top, has organized an event, the King of Fighters, a street fight championship which, with the help of his henchmen infiltrated as fighters, will kill anyone who wants to face it without raising suspicion.
+
+**_Terry Bogard:_**
+
+He is a street fighter who studied several fighting styles, forming his own. He spent his youth challenging stronger rivals, and later, he trained with Master Tung with his brother Andy.
+
+**_Andy Bogard:_**
+
+Andy is one of the adopted sons of Jeff Bogard. When Geese killed his father, he decided to perfect the Shiranui-Ryuu, Ninjutsu and Koppouken, thanks to Mai's grandfather.
+
+**_Joe Higashi:_**
+
+Muay Thai champion who returns to Southtown to investigate a terrible threat. He officially has a relationship with Lilly Kane, which his brother Billy Kane totally disapproves.
+
+**_Billy Kane:_**
+
+He is the bodyguard and right hand of Geese Howard, a very feared criminal in Southtown. Brutal and violent, will try to win the matches even cheating.
+
+**_Duck King:_**
+
+Duck King developed a unique fighting style after losing against Terry in a street fight. He often likes to visit nightclubs or the Pao Pao Cafe.
+
+**_Tung Fu Rue:_**
+
+He is the legendary master of Hakkyokuseiken. He was the former teacher of Jeff Bogard and the evil Geese Howard.
+
+**_Michael Max:_**
+
+Michael continues his training reaching practically superhuman levels, and in this way he manages to re-enter the professional boxing circuit.
+
+**_Raiden:_**
+
+Raiden is a professional wrestler who made his debut on the SWF circuit. Known for his cruelty in the ring, he moved to Southtown after getting involved in illegal fights, and was eventually hired by Geese.
+
+
+
+
+
