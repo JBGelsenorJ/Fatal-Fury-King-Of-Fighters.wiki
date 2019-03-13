@@ -3,7 +3,7 @@
 <ul>
 <li><a href="#narrative-structure">Narrative Structure</a></li>
 <ul>
-<li><a href="#game-backgroud">Game Background</a></li>
+<li><a href="#game-background">Game Background</a></li>
 <li><a href="#characters-biography">Characters Biography</a></li>
 
 </ul>
