@@ -28,3 +28,4 @@ You can find all the information about our game on the following pages:
 [https://gamefaqs.gamespot.com/neo/582037-fatal-fury/faqs/16445](https://gamefaqs.gamespot.com/neo/582037-fatal-fury/faqs/16445)
 https://wiki.neogeodev.org/index.php?title=Framerate
 https://snk.fandom.com/wiki/Neo_Geo_(system)
+https://en.wikipedia.org/wiki/Neo_Geo_(system)
