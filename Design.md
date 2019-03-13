@@ -5,6 +5,19 @@
 <ul>
 <li><a href="#game-background">Game Background</a></li>
 <li><a href="#characters-biography">Characters Biography</a></li>
+<ul>
+<li><a href="#terry-bogard">Terry Bogard</a></li>
+<li><a href="#andy-bogard">Andy Bogard</a></li>
+<li><a href="#joe-higashi">Joe Higashi</a></li>
+<li><a href="#billy-kane">Billy Kane</a></li>
+<li><a href="#duck-king">Duck King</a></li>
+<li><a href="#tung-fu-rue">Tung Fu Rue</a></li>
+<li><a href="#michael-max">Michael Max</a></li>
+<li><a href="#raiden">Raiden</a></li>
+<li><a href="#richard-meyer">Richard Meyer</a></li>
+<li><a href="#hwa-jai">Hwa Jai</a></li>
+<li><a href="#geese-howard">Geese Howard</a></li>
+</ul>
 </ul>
 <li><a href="#analysis-of-each-level">Analysis of each level</a></li>
 <li><a href="#gameplay">Gameplay</a></li>
