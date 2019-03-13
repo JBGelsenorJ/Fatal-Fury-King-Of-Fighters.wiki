@@ -20,6 +20,13 @@
 </ul>
 </ul>
 <li><a href="#analysis-of-each-level">Analysis of each level</a></li>
+<ul>
+<li><a href="#stage-order">Stage order</a></li>
+<li><a href="#phase-1">Phase 1</a></li>
+<li><a href="#phase-2">Phase 2</a></li>
+<li><a href="#phase-3">Phase 3</a></li>
+<li><a href="#final-phase">Final Phase</a></li>
+</ul>
 <li><a href="#gameplay">Gameplay</a></li>
 <ul>
 <li><a href="#controls">Controls</a></li>
@@ -181,7 +188,7 @@ More dangerous is Duck's rolling body attack; it is pretty much invulnerable.  O
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-billy.png)
 
-### Final phase
+### Final Phase
 ### _Geese Howard:_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-geese.png)
