@@ -2,8 +2,8 @@
 ### Narrative Structure
 **_Game Background:_**
 
-Years ago, the city of Southtown had experienced an unprecedented splendor, until a mysterious young man related to organized crime came to this town with his gang, filling the streets with criminals and becoming the city in one of the most dangerous cities in the world. Some people rebelled against Geese, Jeff Bogard, father of Terry and Andy, who died during the battle with the villain. 
-Now both brothers, with the help of their best friend and Muay Thai wrestling champion, Joe Higashi, together they will revenge Jeff and restore peace to help the people of the city.
+Years ago, the city of Southtown was experiencing an unprecedented splendor, until a mysterious young man related to organized crime came with his gang, filling the streets with criminals and becoming the city in one of the most dangerous cities in the world. Some people rebelled against Geese; Jeff Bogard, father of Terry and Andy, died during the battle with the villain. 
+Now both brothers, with the help of their best friend and Muay Thai wrestling champion, Joe Higashi, will revenge Jeff and restore peace to help the people of the city.
 
 However, the road will not be easy. Geese Howard, in his effort to stay on top, has organized an event, the King of Fighters, a street fight championship which, with the help of his henchmen infiltrated as fighters, will kill anyone who wants to face it without raising suspicion.
 
