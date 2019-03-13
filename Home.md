@@ -1,1 +1,1 @@
-Welcome to the Proyecto1-Citm wiki!
+### Fatal Fury: King of fighters
