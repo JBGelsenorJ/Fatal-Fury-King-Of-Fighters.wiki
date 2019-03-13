@@ -8,8 +8,8 @@
 <li><a href="#2-mortal-kombat">Mortal Kombat</a></li>
 <li><a href="#3-art-of-fighting">Art of fighting</a></li>
 <li><a href="#4-world-heroes">World Heroes</a></li>
-<ul>
-<li><a href="#technical-profile"></li>Technical profile</li>
+</ul>
+<li><a href="#technical-profile"></li>Technical profile</a></li>
 </ul>
 
 ## Genre
@@ -32,4 +32,5 @@ This game was released almost a year after Fatal Fury so it didn't represent a l
 Done by the same studio as Fatal Fury, SNK. This game was released almost a year after Fatal Futy in an attemp to compete with Street Fighter II, including original features like the "graphical scaling" effect, reducing characters and backgroud if the player moves apart from them, also this game limited the use of special atacks by adding the _Spirit Gauge_ a bar behind the characters life bar.
 ### 4. World Heroes
 <img src="http://www.fightersgeneration.com/nf3/game/worldheroes-logo-white.png" width="500">
+
 ## Technical profile
