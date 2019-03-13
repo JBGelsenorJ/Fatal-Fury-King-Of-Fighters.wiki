@@ -11,12 +11,11 @@ Probably one of the most successful and beloved fight games of all times. this g
 ### 2. Mortal Kombat
 <img src="http://www.fightersgeneration.com/games/mk-classiclogo.gif" width="500">
 
-This game was released almost a year after Fatal Fury so it didn't represent a lost of sales as big as SF2 did but is a worth of mention.
+This game was released almost a year after Fatal Fury so it didn't represent a lost of sales as big as SF2 did but is a worth of mention. This game inclued the famous Fatality system that allows the player to finish the game with a brutal special attack. As opposed to the normal animated cartoon graphics, the sprites on Mortal Kombat were based on actors, giving them a realistic look and more accurate fighting movement.
 
 ### 3. Art of Fighting
 <img src="http://www.fightersgeneration.com/nx7/game/artoffighting-top.png" width="500">
 
-Like the previous one this game was relesead almost a year after our game. COMPLETAR
-
+Done by the same studio as Fatal Fury, SNK. This game was released almost a year after Fatal Futy in an attemp to compete with Street Fighter II, including original features like the "graphical scaling" effect, reducing characters and backgroud if the player moves apart from them, also this game limited the use of special atacks by adding the _Spirit Gauge_ a bar behind the characters life bar.
 ### 4. World Heroes
 <img src="http://www.fightersgeneration.com/nf3/game/worldheroes-logo-white.png" width="500">
