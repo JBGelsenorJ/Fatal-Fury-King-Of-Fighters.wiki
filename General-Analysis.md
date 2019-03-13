@@ -126,8 +126,8 @@ These are the specifications for both NEO GEO AES
 </table>
 
 <ul><li>the resolution of this console depended of the televison system that was used </li>
-<ul><li**>NTSC(America and Japan):** 59.599 frames/second  </li>
-<li>**PAL(Erope):** 50.429 frames/second  </li>
+<ul><li> **NTSC(America and Japan):** 59.599 frames/second  </li>
+<li> **PAL(Erope):** 50.429 frames/second  </li>
 </ul>
 </ul>
 
