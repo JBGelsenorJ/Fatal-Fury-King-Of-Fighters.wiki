@@ -165,8 +165,18 @@ Despite the fact that Fatal Fury didnt go very well on critics SNK has developed
 <li> <b>Fatal Fury: 1st Contact (Neo Geo Pocket Color game based on RBFF 2) (1999)</b> </li>
 <li> <b>Fatal Fury: Mark of the Wolves (1999)</b> </li>
 </ul>
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/FatalFurySpecial.jpg?raw=true" width="300" height="400">
+
+> Fatal Fury Special
+
 Also is worth of mention that some of the characters of Fatal Fury have appeared on other games like:
 <i>Art of Fighting 2, SNK vs. Capcom: Card Fighters Clash, The King of Fighters '94 or TEKKEN 7.</i>
+
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/KingOfFighters94.jpg?raw=true" width="300" height="500">
+
+> King of Fighters '94
 
 ### Versions
 <ul>
@@ -204,3 +214,7 @@ Also is worth of mention that some of the characters of Fatal Fury have appeared
 <li> <b>Nintendo Switch: April 20 2017 </b> </li>
 <li> <b>Neo Geo Mini: December 3 2018</b> </li>
 </ul>
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/FatalFury1XBOXONE.PNG?raw=true">
+
+> Microsoft shop Fatal Fury: King of Fighters Page
