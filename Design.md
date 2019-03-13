@@ -25,6 +25,7 @@
 <li><a href="#phase-1">Phase 1</a></li>
 <li><a href="#phase-2">Phase 2</a></li>
 <li><a href="#phase-3">Phase 3</a></li>
+<li><a href="#phase-4">Phase 4</a></li>
 <li><a href="#final-phase">Final Phase</a></li>
 </ul>
 <li><a href="#gameplay">Gameplay</a></li>
@@ -183,7 +184,7 @@ More dangerous is Duck's rolling body attack; it is pretty much invulnerable.  O
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terri-vs-raiden.png)
 
-### Phase 3
+### Phase 4
 ### _Billy Kane:_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-billy.png)
