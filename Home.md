@@ -8,7 +8,7 @@ In our game there is not any Artificial Intelligence (AI) so we decided to creat
 ![300](https://retrojuegos.files.wordpress.com/2007/02/garou1.jpg)
 
 ### Members
-This project is been developed by:
+This project has been developed by:
 - Carlos Redolar Torres - [https://github.com/carlosredolar](https://github.com/carlosredolar)
 - Germán Insua Perdomo - [https://github.com/Germanins6](https://github.com/Germanins6)
 - Javier Damián Belda González - [https://github.com/JBGelsenorJ](https://github.com/JBGelsenorJ)
