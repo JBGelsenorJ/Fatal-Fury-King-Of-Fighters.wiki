@@ -38,11 +38,11 @@ This game was developed by a side brunch of SNK called Alpha Denshi (later ADK) 
 
 ## Technical profile
 
-Like we said before this game was initially released for NEO GEO AES and NEO GEO MVS so we are going to talk about the technical profile of both systems.
+These are the specifications for both NEO GEO AES and NEO GEO MVS
 
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/800px-Neo-Geo-AES-Console-Set.png" width="500" class="center">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/800px-Neo-Geo-AES-Console-Set.png" width="400" class="center">
 
-<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/333px-Neo_Geo_full_on.png?raw=true" width="300" height="500" class="center">
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/333px-Neo_Geo_full_on.png?raw=true" width="200" height="400" class="center">
 
 <table>
 <thead><tr>
