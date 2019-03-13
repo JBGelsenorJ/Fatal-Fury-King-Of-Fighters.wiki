@@ -38,11 +38,9 @@ This game was developed by a side brunch of SNK called Alpha Denshi (later ADK) 
 
 ## Technical profile
 
-These are the specifications for both NEO GEO AES and NEO GEO MVS
+These are the specifications for both NEO GEO AES
 
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/800px-Neo-Geo-AES-Console-Set.png" width="400" class="center">
-
-<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/333px-Neo_Geo_full_on.png?raw=true" width="200" height="400" class="center">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/800px-Neo-Geo-AES-Console-Set.png" width="500" class="center">
 
 <table>
 <thead><tr>
@@ -126,5 +124,12 @@ These are the specifications for both NEO GEO AES and NEO GEO MVS
 </tr>
 </tbody>
 </table>
+
+<ul><li>the resolution of this console depended of the televison system that was used </li>
+<ul><li**>NTSC(America and Japan):** 59.599 frames/second  </li>
+<li>**PAL(Erope):** 50.429 frames/second  </li>
+</ul>
+</ul>
+
 
 ## History of the game
