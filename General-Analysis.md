@@ -125,7 +125,7 @@ These are the specifications for the NEO GEO AS:
 </tbody>
 </table>
 
-<ul><li>the resolution of this console depended of the televison system that was used </li>
+<ul><li>the framerate of this console depended of the televison system that was used </li>
 <ul><li> 
 <b>NTSC(America and Japan):</b> 59.599 frames/second</li>
 <li> <b>PAL(Erope):</b> 50.429 frames/second  </li>
