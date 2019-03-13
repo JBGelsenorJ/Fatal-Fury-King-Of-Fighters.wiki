@@ -9,10 +9,10 @@ In our game there is not any Artificial Intelligence (AI) so we decided to creat
 
 ### Members
 That project have been released by:
-- Carlos Redolar Torres           [https://github.com/carlosredolar](https://github.com/carlosredolar)
-- Germán Insua Perdomo            [https://github.com/Germanins6](https://github.com/Germanins6)
-- Javier Damián Belda González    [https://github.com/JBGelsenorJ](https://github.com/JBGelsenorJ)
-- Christian Piña López            [https://github.com/christianpi4](https://github.com/christianpi4)
+- Carlos Redolar Torres - [https://github.com/carlosredolar](https://github.com/carlosredolar)
+- Germán Insua Perdomo - [https://github.com/Germanins6](https://github.com/Germanins6)
+- Javier Damián Belda González - [https://github.com/JBGelsenorJ](https://github.com/JBGelsenorJ)
+- Christian Piña López - [https://github.com/christianpi4](https://github.com/christianpi4)
 
 ### Index
 You can find all the information about our game on the following pages:
