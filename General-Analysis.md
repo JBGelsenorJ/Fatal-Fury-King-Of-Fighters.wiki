@@ -38,4 +38,92 @@ This game was developed by a side brunch of SNK called Alpha Denshi (later ADK) 
 
 ## Technical profile
 
+Like we said before this game was initially released for NEO GEO AES and NEO GEO MVS so we are going to talk about the technical profile of both systems.
+
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/800px-Neo-Geo-AES-Console-Set.png" width="500" class="center">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/333px-Neo_Geo_full_on.png?raw=true" width="300" height="500" class="center">
+
+<table>
+<thead><tr>
+<th align="center">Processor</th>
+<th align="center">Memory</th>
+<th align="center">Display</th>
+<th align="center">Sound</th>
+<th align="center">Power</th>
+<th align="center">Dimensions</th>
+<th align="center">Storage</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<ul>
+<td>
+<li>Main Processor: Motorola 68000: 12 Mhz</li>
+<li>Co-Processor: Zilor Z80: 4Mhz </li>
+<li>Sound chip: Yamaha YM2610:</li>
+<ul>
+<li>15 sound channels: 7 Digital, 4 FM synthesis, 3 PSG, and 1 Noise Channel </li>
+</ul>
+</ul>
+</td>
+<td>
+<li>Main Memory: 64KB</li>
+<li>Main Video Memory: 74KB</li>
+<ul>
+<li>Video Memory: 64KB</li>
+<li>Palette Memory: 8KB</li>
+<li>Fast Video RAM: 2KB</li>
+</ul>
+<li>Sound Memory: 2KB</li>
+</ul>
+</td>
+<td>
+</ul>
+<li>Resolution: 320X224 (normally used only the centermost 304px)</li>
+<li>Color Palette: 65,536</li>
+<li>Maximum  colors on-screen: 4096</li>
+<li>Maximum sprites on-screen: 380</li>
+<li>Minimum sprite size: 1X2</li>
+<li>Maximum sprite size: 16X512</li>
+<li>Background layers: 0 </li>
+<li>Aspect ratio: 4:3</li>
+<li>A/V output: RF, composite video, RGB (with separate 21 pin SCART cable FCG-9)</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Sound CPU: Z80 at 4 MHz</li>
+<li>Sound hardware: YM2610 at 8 MHz, stereo sounds up to 56 kHz</li>
+<li>4 channels FM (4 operators + LFO)</li>
+<li>3 PSG</li>
+<li>1 noise</li>
+<li>7 4-bit ADPCM</li>
+<li>Work RAM (sound): 2KB</li>
+<li>Sound ROM 128KB on-board (only less than 32KB used)</li>
+<li>up to 512KB sound ROM on cartridges</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Source: separate DC 5V (older systems) and DC 9V adapter (newer systems)</li>
+<li>Consumption: 8W older Systems, 5W newer Systems</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Console: 325 mm (width) x 237 mm (depth) x 60 mm (height)</li>
+<li>Controller: 280 mm (width) x 190 mm (depth) x 95 mm (height)</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Removable Memory Card: 2KB or 68-pin JEIDA ver.3 spec memory card</li>
+<ul><li>Any 68-pin memory that fits the JEIDA ver.3 spec will work</li></ul>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+
 ## History of the game
