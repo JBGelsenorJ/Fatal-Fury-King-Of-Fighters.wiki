@@ -28,7 +28,7 @@
 
 ## Narrative Structure
 
-### **_Game Background:_**
+### Game Background
 
 Years ago, the city of Southtown was experiencing an unprecedented splendor, until a mysterious young man related to organized crime came with his gang, filling the streets with criminals and becoming the city in one of the most dangerous cities in the world. Some people rebelled against Geese; Jeff Bogard, father of Terry and Andy, died during the battle with the villain. 
 Now both brothers, with the help of their best friend and Muay Thai wrestling champion, Joe Higashi, will revenge Jeff and restore peace to help the people of the city.
@@ -37,7 +37,9 @@ However, the road will not be easy. Geese Howard, in his effort to stay on top, 
 
 
 ![300](https://www.culturaneogeo.com/reviews/ffury/fatfury1intro-classicterry.jpg)
-### **_Characters biography:_**
+
+### Characters biography
+
 **_Terry Bogard:_**
 
 ![300](https://www.culturaneogeo.com/reviews/fatal%20fury%203/rev/terry1_faf.jpg)
@@ -107,6 +109,7 @@ He is the head of the most important criminal organization in South Town. He is 
 
 ## Analysis of each level
 
+### Stage order
 At the begining of the game, the player have to choose on of the three playable characters (Terry Bogard, Andy Bogard or Joe Higashi). Then the game lets you pick your first opponent and beat them in that order: Richard Meyer, Michael Max, Duck King or Tung Fu Rue. The cycle starts on the opponent that you pick first, so your next opponents will be in that order.
 Next three battles will be against Hwa Jai, Raiden and Billy Kane in that order, then you will fight the final boss, Geese Howard.
 
