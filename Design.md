@@ -110,7 +110,7 @@ He is the head of the most important criminal organization in South Town. He is 
 At the begining of the game, the player have to choose on of the three playable characters (Terry Bogard, Andy Bogard or Joe Higashi). Then the game lets you pick your first opponent and beat them in that order: Richard Meyer, Michael Max, Duck King or Tung Fu Rue. The cycle starts on the opponent that you pick first, so your next opponents will be in that order.
 Next three battles will be against Hwa Jai, Raiden and Billy Kane in that order, then you will fight the final boss, Geese Howard.
 
-mirar este link: [https://gamefaqs.gamespot.com/neo/582037-fatal-fury/faqs/16445](https://gamefaqs.gamespot.com/neo/582037-fatal-fury/faqs/16445)
+
 
 
 ## Gameplay
