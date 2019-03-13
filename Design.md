@@ -29,10 +29,10 @@
 <li><a href="#duck-king">Duck King</a></li>
 <li><a href="#tung-fu-rue">Tung Fu Rue</a></li>
 </ul>
-<li><a href="#phase-2">Phase 2</a></li>
-<li><a href="#phase-3">Phase 3</a></li>
-<lu><a href="#phase-4">Phase 4</a></li>
-<li><a href="#final-phase">Final Phase</a></li>
+<li><a href="#phase-2---hwa-jai">Phase 2 - Hwa Jai</a></li>
+<li><a href="#phase-3---raiden">Phase 3 - Raiden</a></li>
+<lu><a href="#phase-4---billy-kane">Phase 4 - Billy Kane</a></li>
+<li><a href="#final-phase---geese-howard">Final Phase - Geese Howard</a></li>
 </ul>
 <li><a href="#gameplay">Gameplay</a></li>
 <ul>
