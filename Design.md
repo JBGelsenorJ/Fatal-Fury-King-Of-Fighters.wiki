@@ -30,13 +30,9 @@
 <li><a href="#tung-fu-rue">Tung Fu Rue</a></li>
 </ul>
 <li><a href="#phase-2">Phase 2</a></li>
-
 <li><a href="#phase-3">Phase 3</a></li>
-
 <lu><a href="#phase-4">Phase 4</a></li>
-
 <li><a href="#final-phase">Final Phase</a></li>
-
 </ul>
 <li><a href="#gameplay">Gameplay</a></li>
 <ul>
@@ -184,23 +180,19 @@ More dangerous is Duck's rolling body attack; it is pretty much invulnerable.  O
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-tung.png)
 
-### Phase 2
-### _Hwa Jai:_
+### Phase 2 - _Hwa Jai_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-hwa.png)
 
-### Phase 3
-### _Raiden:_
+### Phase 3 - _Raiden_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terri-vs-raiden.png)
 
-### Phase 4
-### _Billy Kane:_
+### Phase 4 - _Billy Kane_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-billy.png)
 
-### Final Phase
-### _Geese Howard:_
+### Final Phase - _Geese Howard_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-geese.png)
 
