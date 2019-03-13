@@ -6,6 +6,7 @@ In our game there is not any Artificial Intelligence (AI) so we decided to creat
 
 <img src="http://xtremeretro.com/wp-content/uploads/2017/12/Fatal-Fury-King-of-Fighters-SNK-1991-Arcade-Xtreme-Retro.png" width="300">
 
+<img src="https://www.google.es/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj917zphf_gAhVCzYUKHc7_B5oQjRx6BAgBEAU&url=https%3A%2F%2Fwww.taringa.net%2F%2Bjuegos%2Ffatal-fury-i-king-of-fighters-te-acordas_huaq2&psig=AOvVaw0HDKOnYizMGNhjBT0RUCrN&ust=1552562053556366" width_"300">
 
 ### Members
 That project have been released by:
