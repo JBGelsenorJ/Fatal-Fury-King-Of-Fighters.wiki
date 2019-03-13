@@ -95,7 +95,7 @@ He is the head of the most important criminal organization in South Town. He is 
 
 ## Gameplay
 
-###Controls
+### Controls
 
 
 
