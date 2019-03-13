@@ -9,7 +9,7 @@
 <li><a href="#3-art-of-fighting">Art of fighting</a></li>
 <li><a href="#4-world-heroes">World Heroes</a></li>
 </ul>
-<li><a href="#technical-profile"></li>Technical profile</a></li>
+<li><a href="#technical-profile">Technical profile</a></li>
 </ul>
 
 ## Genre
