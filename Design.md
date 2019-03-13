@@ -6,7 +6,11 @@
 <li><a href="#game-background">Game Background</a></li>
 <li><a href="#characters-biography">Characters Biography</a></li>
 </ul>
-<li><a href="#analysis-of-each-level"Analysis of each level</a></li>
+<li><a href="#analysis-of-each-level">Analysis of each level</a></li>
+<li><a href="#gameplay">Gameplay</a></li>
+<ul>
+<li><a href="#controls">Controls</a></li>
+</ul>
 </ul>
 
 ## Narrative Structure
@@ -89,6 +93,9 @@ He is a former champion of Muay Thai who was defeated by Joe Higashi. Hoping to 
 He is the head of the most important criminal organization in South Town. He is responsible for the death of Jeff Bogard, whom he murders out of jealousy, when he realizes that Jeff will be the successor of the school of their teacher, Tung Fu Rue.
 ## Analysis of each level
 
+## Gameplay
+
+###Controls
 
 
 
