@@ -222,55 +222,56 @@ The juiced-up Hwa Jai is stronger and faster than he was in the beginning, but i
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terri-vs-raiden.png)
 
+**_Fighting style:_**
 Raiden is a tremendous masked wrestler, and almost impossible to take down in a stand up fight.  Both his range and power are incredible, and he's not nearly as slow as you'd expect.  Aside from his punch and ground kick, he has a throw with absurdly long range, a grab and choke maneuver, a flying body splash, and the ability to spit a cloud of damaging mist.
 
-If you attack Raiden head on, he will likely make you regret it.  His throw is a particular danger up close; he can apply it from well outside of what most gamers think of as proper range.  Instead, it is best to keep your distance and counter Raiden with throws and special moves.  It is important that you learn the range of Raiden's mist attack; you want to play just outside of that range, waiting for the big guy to give you an opening.
-
-Standing outside of mist range and throwing random punches often seems to spur Raiden into action.  Generally he will do one of three things:  jump at you with a body splash, spit his mist, or jump into the back row.  If he goes for a splash, block it and throw him as soon as he lands, then back quickly out of his range.  If he spits mist, wait for it to go away and hit Raiden with a special:  Terry should use his Burning Knuckle, Andy should bust out a Zaneiken, and Joe should go for a Tiger Knee or a Slash Kick.  If Raiden jumps to the back row, immediately jump after him.  Typically, he will jump back to the front row to avoid you.  Keep hammering on the button so you follow him.  Most of the time, you will eventually hit him doing this, usually scoring a knockdown.  After a little practice, you'll get a feel for the method.
-
+**_Weakness:_**
 So, as an overview, you should never walk or jump at Raiden.  You should only approach him with a row jump or one of the specials listed above.  Otherwise, let him come to you and throw him.  Sometimes you'll find that Raiden is simply in the wrong range for one of these tactics, however; in that case, block and look for an opening to back away.  If you get cornered, try to knock Raiden down with a special.  This won't be easy, but it is preferable to trying to match the big guy blow for blow.  Once in a while a desperate combo of regular moves will catch him off guard, but this is in no way dependable and should only be used if you're having trouble using a special.
+
+**_Strength:_**
+If you attack Raiden head on, he will likely make you regret it.  His throw is a particular danger up close; he can apply it from well outside of what most gamers think of as proper range.  Instead, it is best to keep your distance and counter Raiden with throws and special moves.  It is important that you learn the range of Raiden's mist attack; you want to play just outside of that range, waiting for the big guy to give you an opening.
 
 ### Phase 4 - _Billy Kane_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-billy.png)
 
+**_Fighting style:_**
 Billy's a punk with a bandanna, motorcycle boots, and a big red staff.  He is a dangerous fighter who will poke you to death while remaining well out of your range.  He has two special moves, one of which is his greatest strength and the other of which is his greatest weakness.
 
-In Billy's strong special, he uses his staff to vault toward you and boot you in the head.  This move is fast and it hurts, and up close it seems unblockable.  The trick is, you have to press the joystick toward Billy to block the move, which takes pretty sharp timing (Street Fighter 3 players should be up for it, though).  You can also jump over Billy as he vaults, but you won't be able to get a clean counter in.  If Billy uses the move from long range you can block it normally, but it's tougher to get a counter.  Basically, at close range it's an automatic cross-up.
-
+**_Weakness:_**
 In Billy's weak special, he throws his staff and sends it spinning at you.  If you happen to be jumping at the time, the move will knock you down, but otherwise it's a minor inconvenience at best.  While Billy's staff can hit a human being all day with no trouble, it shatters instantly when it hits the ground.  Without his weapon, Billy cowers with his hands over his face, which for some reason renders him invulnerable.  However, he cannot attack...he just stands there, being invulnerable.  This will end when a 
 green-suited fellow in the crowd - the same dickweed who gave Hwa Jai his power drink - throws Billy a new staff.  This is your chance to destroy Billy Kane.
 
 Billy leaps into the air to catch his new staff.  As he comes in for a landing, just walk right up and throw him.  As he hits the ground he will drop his staff again, where again it will shatter.  Green Suit throws him a new one, you throw him again, the staff shatters, and so forth.  You can easy spam this technique until Billy is done.
+Keep him off balance and always look for a throw opportunity.
 
-Otherwise, it's best to approach Billy from the air; unless he does his staff throw, you can usually get in on him.  Once you're close, you can try for a throw, which will of course set up the pattern mentioned above.  If the throw isn't happening, low punches and Joe's knee slide are OK offense, but never throw more than a couple of strikes in a row before you start blocking.  Billy does have some potent offense, and he can beat you in a hurry if he catches you napping.  Waiting him out works quite well if you're good at blocking his vaulting kick special, but otherwise you're going to have to give him a little offense to interrupt his specials.  Keep him off balance and always look for a throw opportunity.
+**_Strength:_**
+In Billy's strong special, he uses his staff to vault toward you and boot you in the head.  This move is fast and it hurts, and up close it seems unblockable.  The trick is, you have to press the joystick toward Billy to block the move, which takes pretty sharp timing.  You can also jump over Billy as he vaults, but you won't be able to get a clean counter in.  If Billy uses the move from long range you can block it normally, but it's tougher to get a counter.  Basically, at close range it's an automatic cross-up.
 
 ### Final Phase - _Geese Howard_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-geese.png)
 
+**_Fighting style:_**
 Here he is, it's the big man himself, and he makes every other bad guy on this list seem about as tough as a wayward gang of Care Bears.  He doesn't look too bad; he's a moderately sized blonde man in a gi and hakama pants.  In addition, he only has two special moves...but let me tell you right now, they are more than enough to get the job done.
 
+**_Strength:_**
 First off is the Reppuken, Geese's projectile attack.  It looks just like Terry's Power Wave, except it's blue in color, much faster, travels the entire length of the screen, and does somewhere around 40% damage!  Geese can only have one Reppuken onscreen at a time, but they are so fast it will seem like he is throwing them in full autofire.  The move has absolutely zero recovery time; if you try to jump over it and boot Geese in the head, you are liable to meet the Ateminage, Geese's second special move.
 
 The infuriating Ateminage is Geese's all purpose counter.  You never see it coming, it just kinda happens.  You'll be tossing a move at Geese, any move at all other than a fireball or a throw, and suddenly you will freeze for a second and Geese will throw you for heavy damage.  That's it, that's all there is to the move.  There are a few ways around it, which will be discussed below.
 
+**_Weakness:_**
 The major rule when fighting Geese is DEFENSE.  Always be ready to block!  Never jump at him...jump-in attacks are not defensive.  Stand your ground and stay on full alert at all times, ready to block at the drop of hat.  With Geese, you must choose your moment to strike very carefully.
 
 There are basically two ways to deal with Geese, and both of them require careful timing.  The best method is to cautiously approach him, still ready to block at any moment, and throw him.  That's right, just walk up and throw the guy.  When you get close enough, he will typically try for a spinning kick, but you can usually get the throw in beforehand.  Don't use any regular moves or specials, as Geese is too likely to use the Ateminage on you.
   
-The real trick here is the approach.  When the match opens, Geese will frequently start tossing Reppukens like there's no tomorrow.  Jumping over one towards Geese is a bad idea, as discussed above.  Jumping straight up is also ineffective, as you will just wind up landing on a second Reppuken on the way down.  Your best bet is to just stand there and block.  Although a blocked Reppuken takes off about 5% damage, you'll have to grin and bear it.  Eventually Geese will get tired of Reppukens and try some of 
+Your best bet is to just stand there and block.  Although a blocked Reppuken takes off about 5% damage, you'll have to grin and bear it.  Eventually Geese will get tired of Reppukens and try some of 
 his other moves.
 
 Study Geese as you fight him.  You want to learn what the Reppuken animation looks like so you can block it the second he starts to toss one.  If you can do that, you can approach Geese and set him up for a throw.
 
-As a side note, you can get an easy throw on Geese if he tries to hit you with a jump kick.  Blocking the move leaves you in perfect throw range almost every time.
-
-A second side note:  if Geese starts walking backwards as you approach him, he's yours.  March right up to him and throw him down hard.
-
-The second anti-Geese tactic is generally inferior to the one mentioned above, but it is included here to provide the reader with an alternative.  For this method, you must be very familiar with the maximum range of your B kick.  Approach Geese cautiously, in the same manner listed above, but in this case you throw your B kick at the absolute outside edge of its range.  Most of the time Geese will go for a Reppuken to counter, but so long as he doesn't start throwing the fireball before you start your kick, you will hit him right out of it.  After hitting him, reacquire the correct range as soon as possible and repeat the method.  He will very rarely use the Ateminage when you're at this range...almost never.
-
-Again, you must approach Geese cautiously; after you kick him away, he will occasionally barrage you with Reppukens.  You must ride out the storm, then you can again try to get Geese in range for a swift kick.  Also, if Geese row jumps, use the joystick to roll to his row; there is no sense in flying at him and leaving yourself open for pain.
+You can get an easy throw on Geese if he tries to hit you with a jump kick.  Blocking the move leaves you in perfect throw range almost every time.
+If Geese starts walking backwards as you approach him, he's yours.  March right up to him and throw him down hard.
 
 ## Gameplay
 
