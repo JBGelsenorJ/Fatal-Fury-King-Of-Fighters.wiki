@@ -29,3 +29,4 @@ You can find all the information about our game on the following pages:
 https://wiki.neogeodev.org/index.php?title=Framerate
 https://snk.fandom.com/wiki/Neo_Geo_(system)
 https://en.wikipedia.org/wiki/Neo_Geo_(system)
+https://strategywiki.org/wiki/Fatal_Fury/Moves
