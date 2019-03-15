@@ -48,6 +48,7 @@ After introduce credits the game redirects to a control screen where you can see
 
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/UI/6.Character_Selection/fatfury1036.png?raw=true" width="500">
+
 ### 6. Geese Howard
 
 ### 7. Bonus Round
