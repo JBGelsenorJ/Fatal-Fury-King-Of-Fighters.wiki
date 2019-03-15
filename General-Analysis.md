@@ -218,3 +218,9 @@ Also is worth of mention that some of the characters of Fatal Fury have appeared
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/FatalFury1XBOXONE.PNG?raw=true">
 
 > Microsoft shop Fatal Fury: King of Fighters Page
+<blockquote>
+You can here return to:
+[Home](Home)
+
+<a href="#page-content">Up</a>
+</blockquote>
