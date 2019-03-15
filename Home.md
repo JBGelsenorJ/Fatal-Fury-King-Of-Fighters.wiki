@@ -6,12 +6,12 @@ Fatal fury is a head-to-head fighting game released by SNK for arcade and home p
 *In our game there is not any Artificial Intelligence (AI) so we decided to use only the PLAYERvsPLAYER mode instead of the PLAYERvsCPU mode.*
 
 
-![300](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/garou1.jpg)
+![300](https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/garou1.jpg)
 
 ### Members
 This project has been developed by:
 
-<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/Team.jpg?raw=true" width="500">
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/Team.jpg?raw=true" width="500">
 
 <i>From left to right:</i>
 
