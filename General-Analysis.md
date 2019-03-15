@@ -23,21 +23,21 @@ Fatal Fury King of fighters is a fighting videogame developed and published by S
 ## Competitors
 The fighting genre was at his prime by the time this game was released so it had a lot of competitors to deal with:
 ### 1. Street Fighter II 
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/streetfighter2-white-logo.gif" width="500">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/streetfighter2-white-logo.gif" width="500">
  
 Probably one of the most successful and beloved fight games of all times. this game was released on the same year as Fatal Fury: King of fighters, this game had better critics and more units sold. Our game never represented a real competitor for Street Fighter 2 but it had interesting options(like the 2P vs CPU mode) that SF didn't have.
 
 ### 2. Mortal Kombat
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/mk-classiclogo.gif" width="500">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/mk-classiclogo.gif" width="500">
 
 This game was released almost a year after Fatal Fury so it didn't represent a lost of sales as big as SF2 but is a worth of mention. This game inclued the famous Fatality system that allows the player to finish the game with a brutal special attack. As opposed to the normal animated cartoon graphics, the sprites on Mortal Kombat were based on actors, giving them a realistic look and more accurate fighting movement.
 
 ### 3. Art of Fighting
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/artoffighting-top.png" width="500">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/artoffighting-top.png" width="500">
 
 Done by the same studio as Fatal Fury (SNK). This game was released almost a year after (Like Mortal Kombat and World Heroes) Fatal Futy in an attemp to compete with Street Fighter II, including original features like the "graphical scaling" effect: reducing characters and backgroud if the player moves apart from them. This game limited the use of special atacks by adding the _Spirit Gauge:_ a bar under the characters life bar, when it was low charged the special atacks became weaker and the characters had the ability to taunt the enemy to reduce his gauge. 
 ### 4. World Heroes
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/worldheroes-logo-white.png" width="500">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/worldheroes-logo-white.png" width="500">
 
 This game was developed by a side brunch of SNK called Alpha Denshi (later ADK) but nowadays the royalties are in control of SNK. Unlike other games made by SNK this one recieved good ratings by different magazines and was commercially successful upon release, in 1994 according to K Lee (a reviewer for Gamefan magazine) this game put SNK on the radar for players.
 
@@ -45,7 +45,7 @@ This game was developed by a side brunch of SNK called Alpha Denshi (later ADK) 
 
 These are the specifications for the NEO GEO AS:
 
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/800px-Neo-Geo-AES-Console-Set.png" width="500" class="center">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/800px-Neo-Geo-AES-Console-Set.png" width="500" class="center">
 
 <table>
 <thead><tr>
@@ -166,7 +166,7 @@ Despite the fact that Fatal Fury didnt go very well on critics SNK has developed
 <li> <b>Fatal Fury: Mark of the Wolves (1999)</b> </li>
 </ul>
 
-<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/FatalFurySpecial.jpg?raw=true" width="300" height="400">
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/FatalFurySpecial.jpg?raw=true" width="300" height="400">
 
 > Fatal Fury Special
 
@@ -174,7 +174,7 @@ Also is worth of mention that some of the characters of Fatal Fury have appeared
 <i>Art of Fighting 2, SNK vs. Capcom: Card Fighters Clash, The King of Fighters '94 or TEKKEN 7.</i>
 
 
-<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/KingOfFighters94.jpg?raw=true" width="300" height="500">
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/KingOfFighters94.jpg?raw=true" width="300" height="500">
 
 > King of Fighters '94
 
@@ -215,7 +215,7 @@ Also is worth of mention that some of the characters of Fatal Fury have appeared
 <li> <b>Neo Geo Mini: December 3 2018</b> </li>
 </ul>
 
-<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/FatalFury1XBOXONE.PNG?raw=true">
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/FatalFury1XBOXONE.PNG?raw=true">
 
 > Microsoft shop Fatal Fury: King of Fighters Page
 
