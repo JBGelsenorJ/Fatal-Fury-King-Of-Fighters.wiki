@@ -20,7 +20,7 @@
 ## Game Workflow
 
 ### 1. NeoGeo Intro
-When the player starts the game the first thing that he can see es the NEO-Geo introduccion. 
+When the player starts the game the first thing that he can see the NEO-Geo introduccion. 
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/UI/1.Intro_NEO_GEO/fatfury1000.png?raw=true" width="500">
 
@@ -34,13 +34,20 @@ The third thing you can see after the intros is the start screen in where you ca
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/UI/3.Start_Screen_FF/fatfury1011.png?raw=true" width="500">
 
-### 4. Demonstration
+### 4. Demonstration/Controls
 In the time that the player don't introduce any credit the game continues with a demostration of the gameplay until you introduce credits.
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/UI/4.Demostration/fatfury1013.png?raw=true" width="500">
 
+After introduce credits the game redirects to a control screen where you can see the three main characters doing the basic movements and below them there are starting for the left the joystick and the four bottons (Red, Yellow and Blue, the Green in this game is not useful).
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/UI/5.HowToPlay/fatfury1025.png?raw=true" width="500">
+
 ### 5. Map Order
 
+
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/UI/6.Character_Selection/fatfury1036.png?raw=true" width="500">
 ### 6. Geese Howard
 
 ### 7. Bonus Round
