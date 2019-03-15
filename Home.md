@@ -12,7 +12,9 @@ Fatal fury is a head-to-head fighting game released by SNK for arcade and home p
 This project has been developed by:
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/WikiImages/Team.jpg?raw=true" width="500">
-_From left to right_
+
+<i>From left to right</i>
+
 - Carlos Redolar Torres - [https://github.com/carlosredolar](https://github.com/carlosredolar)
 - Javier Damián Belda González - [https://github.com/JBGelsenorJ](https://github.com/JBGelsenorJ)
 - Germán Insua Perdomo - [https://github.com/Germanins6](https://github.com/Germanins6)
