@@ -35,3 +35,4 @@ https://wiki.neogeodev.org/index.php?title=Framerate
 https://snk.fandom.com/wiki/Neo_Geo_(system)
 https://en.wikipedia.org/wiki/Neo_Geo_(system)
 https://strategywiki.org/wiki/Fatal_Fury/Moves
+http://www.arcade-fighter.com/af/guias/fatal-fury-king-of-fighters.php
