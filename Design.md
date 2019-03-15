@@ -277,5 +277,60 @@ If Geese starts walking backwards as you approach him, he's yours.  March right 
 
 ### Controls
 
+### Basic Moves
+
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Punch
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Kick
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/b.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Plane Attack
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/a.png"> or <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/b.png"> (if opponent is in a different plane)
+</td>
+</tbody>
+<tbody>
+<td>
+Throw
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/c.png">
+</td>
+</tbody>
+</table>
+
+
+
+
+<blockquote>
+You can here return to:
+
+[Home](Home)
+
+<a href="#design">Up</a>
+
+</blockquote>
+
 
 
