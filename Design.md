@@ -315,7 +315,7 @@ Plane Attack
 Throw
 </td>
 <td>
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/c.png">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/derecha.png">  + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/c.png"> (close to opponent)
 </td>
 </tbody>
 </table>
