@@ -220,6 +220,7 @@ Also is worth of mention that some of the characters of Fatal Fury have appeared
 > Microsoft shop Fatal Fury: King of Fighters Page
 <blockquote>
 You can here return to:
+
 [Home](Home)
 
 <a href="#page-content">Up</a>
