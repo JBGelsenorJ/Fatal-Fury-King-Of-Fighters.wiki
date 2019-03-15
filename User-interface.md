@@ -25,7 +25,7 @@ When the player starts the game the first thing that he can see es the NEO-Geo i
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/UI/1.Intro_NEO_GEO/fatfury1000.png?raw=true" width="500">
 
 ### 2. Fatal Fury Intro
-After NeoGeo Intro appears the Fatal Fury intro, in where you can see the background and the main player appearing for the left side of the window, after this appears the title name of the game.
+After NeoGeo Intro appears the Fatal Fury intro, in where you can see the background and the main player appearing from the left side of the window, after this appears the title name of the game.
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/UI/2.Intro_Fatal_Fury/fatfury1010.png?raw=true" width="500">
 
