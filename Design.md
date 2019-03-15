@@ -56,68 +56,68 @@ However, the road will not be easy. Geese Howard, in his effort to stay on top, 
 
 ### **_Terry Bogard:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry1_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry1_faf.jpg)
 
 He is a street fighter who studied several fighting styles, forming his own. He spent his youth challenging stronger rivals, and later, he trained with Master Tung with his brother Andy.
 
 
 ### **_Andy Bogard:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/andy_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/andy_faf.jpg)
 
 Andy is one of the adopted sons of Jeff Bogard. When Geese killed his father, he decided to perfect the Shiranui-Ryuu, Ninjutsu and Koppouken, thanks to Mai's grandfather.
 
 ### **_Joe Higashi:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/joe_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/joe_faf.jpg)
 
 Muay Thai champion who returns to Southtown to investigate a terrible threat. He officially has a relationship with Lilly Kane, which his brother Billy Kane totally disapproves.
 
 ### **_Billy Kane:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/billy_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/billy_faf.jpg)
 
 He is the bodyguard and right hand of Geese Howard, a very feared criminal in Southtown. Brutal and violent, will try to win the matches even cheating.
 
 ### **_Duck King:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/duck_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/duck_faf.jpg)
 
 Duck King developed a unique fighting style after losing against Terry in a street fight. He often likes to visit nightclubs or the Pao Pao Cafe.
 
 ### **_Tung Fu Rue:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/tung_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/tung_faf.jpg)
 
 He is the legendary master of Hakkyokuseiken. He was the former teacher of Jeff Bogard and the evil Geese Howard.
 
 ### **_Michael Max:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/michael_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/michael_faf.jpg)
 
 Michael continues his training reaching practically superhuman levels, and in this way he manages to re-enter the professional boxing circuit.
 
 ### **_Raiden:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/raiden_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/raiden_faf.jpg)
 
 Raiden is a professional wrestler who made his debut on the SWF circuit. Known for his cruelty on the ring, he moved to Southtown after getting involved in illegal fights, and was finally hired by Geese.
 
 ### **_Richard Meyer:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/richard_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/richard_faf.jpg)
 
 He emigrated to the United States, settling in Southtown. It was here where he inaugurated Pao Pao Cafe, a nightclub that remembers his native country, Brazil. He sign in the tournament to promote the Pao Pao Cafe.
 
 ### **_Hwa Jai:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/hwa_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/hwa_faf.jpg)
 
 He is a former champion of Muay Thai who was defeated by Joe Higashi. Hoping to improve his previously unbeatable technique, he perfected Joe's Tiger Kick to create his own Dragon Kick.
 
 ### **_Geese Howard:_**
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/geese_faf.jpg)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/geese_faf.jpg)
 
 He is the head of the most important criminal organization in South Town. He is responsible for the death of Jeff Bogard, whom he murders out of jealousy, when he realizes that Jeff will be the successor of the school of their teacher, Tung Fu Rue.
 
@@ -135,7 +135,7 @@ for a relatively easy win.  Each character is detailed below.
 
 ### _Richard Meyer:_
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-richard.png)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-richard.png)
 
 **_Fighting style:_**
 A deceptive Capoeira fighter, Richard can be a bit confusing the first few times you face him. He kicks at you from handstands and while hanging from the ceiling, and will leap at you in a spinning flurry of 
@@ -152,7 +152,7 @@ One particular trick of Richard's is to hit a handstand and just stay there, las
 
 ### _Michael Max:_
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-michael.png)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-michael.png)
 
 **_Fighting style:_**
 Probably the easiest CPU enemy to beat, Michael Max is a mean looking boxer who takes you on by the seashore.  Michael's standing punches are fast and damaging and he has his own version of Joe Higashi's Hurricane Upper (the perhaps more accurately named Tornado Upper).
@@ -165,7 +165,7 @@ One word of warning:  don't try to get in Michael's face and match him blow for 
 
 ### _Duck King:_
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-duck.png)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-duck.png)
 
 **_Fighting style:_**
 Duck King, is one of the most balanced enemies. His offense consists mostly of spinning and flying kicks, a sliding kick from the ground, and a powerful aerial rolling body attack. 
@@ -178,7 +178,7 @@ More dangerous is Duck's rolling body attack; it is pretty much invulnerable.  O
 
 ### _Tung Fu Rue:_
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-tung.png)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-tung.png)
 
 **_Fighting style:_**
 Tung Fu Rue is two different characters.  He starts out as an unassuming little old man, but after taking a few hits he changes into a hulking brute.  He transforms into his roid rage form after you knock him down to about 75% health.  He transforms back to geezer form at about 25% health.
@@ -201,7 +201,7 @@ You cannot throw Tung in his giant freak form.  In addition, he gains a projecti
 
 ### Phase 2 - _Hwa Jai_
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-hwa.png)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-hwa.png)
 
 **_Fighting style:_**
 Hwa Jai is another Muay Thai stylist; he's basically a palette-swapped Joe with a different head.  He has Joe's basic moves and after taking a few hits, he gains a special called the Rocket, an improved version of the Tiger Knee.
@@ -220,7 +220,7 @@ The juiced-up Hwa Jai is stronger and faster than he was in the beginning, but i
 
 ### Phase 3 - _Raiden_
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terri-vs-raiden.png)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terri-vs-raiden.png)
 
 **_Fighting style:_**
 Raiden is a tremendous masked wrestler, and almost impossible to take down in a stand up fight.  Both his range and power are incredible, and he's not nearly as slow as you'd expect.  Aside from his punch and ground kick, he has a throw with absurdly long range, a grab and choke maneuver, a flying body splash, and the ability to spit a cloud of damaging mist.
@@ -233,7 +233,7 @@ If you attack Raiden head on, he will likely make you regret it.  His throw is a
 
 ### Phase 4 - _Billy Kane_
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-billy.png)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-billy.png)
 
 **_Fighting style:_**
 Billy's a punk with a bandanna, motorcycle boots, and a big red staff.  He is a dangerous fighter who will poke you to death while remaining well out of your range.  He has two special moves, one of which is his greatest strength and the other of which is his greatest weakness.
@@ -250,7 +250,7 @@ In Billy's strong special, he uses his staff to vault toward you and boot you in
 
 ### Final Phase - _Geese Howard_
 
-![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/terry-vs-geese.png)
+![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-geese.png)
 
 **_Fighting style:_**
 Here he is, it's the big man himself, and he makes every other bad guy on this list seem about as tough as a wayward gang of Care Bears.  He doesn't look too bad; he's a moderately sized blonde man in a gi and hakama pants.  In addition, he only has two special moves...but let me tell you right now, they are more than enough to get the job done.
@@ -291,7 +291,7 @@ If Geese starts walking backwards as you approach him, he's yours.  March right 
 Punch
 </td>
 <td>
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/a.png">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
 </td>
 </tbody>
 <tbody>
@@ -299,7 +299,7 @@ Punch
 Kick
 </td>
 <td>
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/b.png">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/b.png">
 </td>
 </tbody>
 <tbody>
@@ -307,7 +307,7 @@ Kick
 Plane Attack
 </td>
 <td>
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/a.png"> or <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/b.png"> (if opponent is in a different plane)
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png"> or <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/b.png"> (if opponent is in a different plane)
 </td>
 </tbody>
 <tbody>
@@ -315,7 +315,7 @@ Plane Attack
 Throw
 </td>
 <td>
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/derecha.png">  + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/c.png"> (close to opponent)
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png">  + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png"> (close to opponent)
 </td>
 </tbody>
 </table>
