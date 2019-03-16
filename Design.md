@@ -39,9 +39,9 @@
 <li><a href="#controls--character-combos">Controls & Character Combos</a></li>
 <ul>
 <li><a href="#basic-moves">Basic Moves</a></li>
-<li><a href="#terry-bogard">Terry Bogard</a></li>
-<li><a href="#andy-bogard">Andy Bogard</a></li>
-<li><a href="#joe-higashi">Joe Higashi</a></li>
+<li><a href="#terry-bogard-1">Terry Bogard</a></li>
+<li><a href="#andy-bogard-1">Andy Bogard</a></li>
+<li><a href="#joe-higashi-1">Joe Higashi</a></li>
 <li><a href="#duck-king-2">Duck King</a></li>
 <li><a href="#richard-meyer-2">Richard Meyer</a></li>
 <li><a href="#michael-max-2">Michael Max</a></li>
@@ -436,6 +436,57 @@ Kuhadan
 </tbody>
 </table>
 
+### Joe Higashi
+
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Headlock Throw
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Hurricane Upper
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izq-abajo-derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+TNT Punch
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/tap.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Slash Kick
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-izquierda.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/b.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Tiger Kick
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/Arcade-Stick-CDb.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/diagonal-der-arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/b.png">
+</td>
+</tbody>
+</table>
+
 ### Duck King
 
 <table>
@@ -466,12 +517,311 @@ Headspin Attack
 Spinning Throw
 </td>
 <td>
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda-abajo-derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izq-abajo-derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
 </td>
 </tbody>
 </table>
 
+### Richard Meyer
 
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Throw
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Beetle Ring
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-derecha.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/diagonal-der-arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Wild Horn
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/b.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Rolling Fang
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+</table>
+
+### Michael Max
+
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Bomber Throw
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Step Sway
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"> or <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Tornado Upper
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-derecha.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/diagonal-der-arriba.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Tempest Rush
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/tap.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Gust Dash Upper
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+</table>
+
+### Tung Fu Rue
+
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Houtousuzian
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-izquierda.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Kureishin
+</td>
+<td>
+When Tung is 2/3 to 1/3 of his life
+</td>
+</tbody>
+<tbody>
+<td>
+Senpuuken
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Senpuukyaku
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/b.png">
+</td>
+</tbody>
+</table>
+
+### Hwa Jai
+
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Neck Throw
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Dragon Back-Breaker
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha-abajo-izquierda.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Super Drink
+</td>
+<td>
+When Hwa has 2/3 or less of his life
+</td>
+</tbody>
+<tbody>
+<td>
+Dragon Kick
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-derecha.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/diagonal-der-arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/b.png">
+</td>
+</tbody>
+</table>
+
+### Raiden
+
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Body Crusher
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Escape Footwork
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"> 
+</td>
+</tbody>
+<tbody>
+<td>
+Poison Mist
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-izquierda.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Hanging Bull
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-derecha.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/diagonal-der-arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+</table>
+
+### Billy Kane
+
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Senpuu Kon
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Shuuten Renpa Kon
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/tap.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png"> 
+</td>
+</tbody>
+</table>
+
+### Geese Howard
+
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Tomoe Nage
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Escape Footwork
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"> 
+</td>
+</tbody>
+<tbody>
+<td>
+Reppuken
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izq-abajo-derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Kubi Jime
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-derecha.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/diagonal-der-arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Atemi Nage
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-derecha.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/diagonal-der-arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+</table>
 
 
 
