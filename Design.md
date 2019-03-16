@@ -24,10 +24,10 @@
 <li><a href="#stage-order">Stage order</a></li>
 <li><a href="#phase-1">Phase 1</a></li>
 <ul>
-<li><a href="#richard-meyer">Richard Meyer</a></li>
-<li><a href="#michael-max">Michael Max</a></li>
-<li><a href="#duck-king">Duck King</a></li>
-<li><a href="#tung-fu-rue">Tung Fu Rue</a></li>
+<li><a href="#richard-meyer-1">Richard Meyer</a></li>
+<li><a href="#michael-max-1">Michael Max</a></li>
+<li><a href="#duck-king-1">Duck King</a></li>
+<li><a href="#tung-fu-rue-1">Tung Fu Rue</a></li>
 </ul>
 <li><a href="#phase-2---hwa-jai">Phase 2 - Hwa Jai</a></li>
 <li><a href="#phase-3---raiden">Phase 3 - Raiden</a></li>
@@ -36,7 +36,21 @@
 </ul>
 <li><a href="#gameplay">Gameplay</a></li>
 <ul>
-<li><a href="#controls">Controls</a></li>
+<li><a href="#controls--character-combos">Controls & Character Combos</a></li>
+<ul>
+<li><a href="#basic-moves">Basic Moves</a></li>
+<li><a href="#terry-bogard">Terry Bogard</a></li>
+<li><a href="#andy-bogard">Andy Bogard</a></li>
+<li><a href="#joe-higashi">Joe Higashi</a></li>
+<li><a href="#duck-king-2">Duck King</a></li>
+<li><a href="#richard-meyer-2">Richard Meyer</a></li>
+<li><a href="#michael-max-2">Michael Max</a></li>
+<li><a href="#tung-fu-rue-2">Tung Fu Rue</a></li>
+<li><a href="#hwa-jai-1">Hwa Jai</a></li>
+<li><a href="#raiden-1">Raiden</a></li>
+<li><a href="#billy-kane-1">Billy Kane</a></li>
+<li><a href="#geese-howard-1">Geese Howard</a></li>
+</ul>
 </ul>
 </ul>
 
@@ -275,7 +289,7 @@ If Geese starts walking backwards as you approach him, he's yours.  March right 
 
 ## Gameplay
 
-### Controls
+## Controls & Character Combos
 
 ### Basic Moves
 
@@ -369,9 +383,93 @@ Rising Tackle
 <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/hold-abajo.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
 </td>
 </tbody>
+</table>
 
 ### Andy Bogard
 
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Backdrop
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Hishoken
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Zaneiken
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Shoryudan
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/hold-abajo.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Kuhadan
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/Arcade-Stick-CDb.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/diagonal-der-arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/b.png">
+</td>
+</tbody>
+</table>
+
+### Duck King
+
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Backdrop
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Headspin Attack
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Spinning Throw
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/izquierda-abajo-derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+</table>
 
 
 
