@@ -288,6 +288,13 @@ If Geese starts walking backwards as you approach him, he's yours.  March right 
 
 ## Gameplay
 
+*describe the mechanics
+
+*rules
+
+*states
+
+
 ## Controls & Character Combos
 
 ### Basic Moves
