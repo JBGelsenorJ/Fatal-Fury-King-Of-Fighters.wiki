@@ -320,6 +320,61 @@ Throw
 </tbody>
 </table>
 
+### Terry Bogard
+
+<table>
+<thead>
+<tr>
+<th align="center">Move</th>
+<th align="center">Input</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Buster Throw
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/c.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Power Wave
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Burn Knuckle
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-izquierda.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Crack Shoot
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/Arcade-Stick-CDb.png"><img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/diagonal-der-arriba.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/b.png">
+</td>
+</tbody>
+<tbody>
+<td>
+Rising Tackle
+</td>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/hold-abajo.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+</td>
+</tbody>
+
+### Andy Bogard
+
+
+
+
 
 
 
