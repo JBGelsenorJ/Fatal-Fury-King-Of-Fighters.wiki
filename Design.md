@@ -152,8 +152,7 @@ for a relatively easy win.  Each character is detailed below.
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-richard.png)
 
 **_Fighting style:_**
-A deceptive Capoeira fighter, Richard can be a bit confusing the first few times you face him. He kicks at you from handstands and while hanging from the ceiling, and will leap at you in a spinning flurry of 
-outstretched legs. He also crouches frequently for low kicks.  
+A deceptive Capoeira fighter. He kicks at you from handstands and while hanging from the ceiling, and will leap at you in a spinning flurry of outstretched legs. He also crouches frequently for low kicks.  
 
 **_Weakness:_**
 Once you get used to his tactics, he's really not so tough. His jump-in pinwheel kick can be blocked into a throw with little effort, and most of his regular moves can be stuffed with simple standing A punches. 
@@ -218,9 +217,9 @@ You cannot throw Tung in his giant freak form.  In addition, he gains a projecti
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-hwa.png)
 
 **_Fighting style:_**
-Hwa Jai is another Muay Thai stylist; he's basically a palette-swapped Joe with a different head.  He has Joe's basic moves and after taking a few hits, he gains a special called the Rocket, an improved version of the Tiger Knee.
+Hwa Jai is another Muay Thai stylist. He has Joe's basic moves and after taking a few hits, he gains a special called the Rocket, an improved version of the Tiger Knee.
 
-At the beginning of the match, Hwa Jai isn't much of a problem.  He throws a few punches and kicks, and occasionally leaps in with a punch.  Once you get him to about 70% health, however, a green-suited man (undoubtedly one of Geese's lackeys) throws him a bottle of some dubious liquid.  Hwa Jai turns invulnerable as he catches the bottle and chugs it.  Once he's done he becomes vulnerable again, but his skin turns red, he starts drooling, and he gains the ability to use the Rocket maneuver.
+At the beginning of the match, Hwa Jai isn't much of a problem.  He throws a few punches and kicks, and occasionally leaps in with a punch.  Once you get him to about 70% health, a green-suited man throws him a bottle of some dubious liquid. Hwa Jai turns invulnerable as he catches the bottle and chugs it.  Once he's done he becomes vulnerable again, but his skin turns red, he starts drooling, and he gains the ability to use the Rocket maneuver.
 
 **_Weakness:_**
 The first thing you want to do is weaken Hwa Jai as much as possible before he juices up.  The best recipe for this is a pair of throws.  Two throws in a row will have Hwa Jai at a mere 50% health before he starts 
