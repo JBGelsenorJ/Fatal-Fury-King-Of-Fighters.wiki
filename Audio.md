@@ -28,3 +28,12 @@
 |       	|       	|            	|
 
 ## FX
+
+<blockquote>
+You can here return to:
+
+[Home](Home)
+
+<a href="#general-analysis">Up</a>
+
+</blockquote>
