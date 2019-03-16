@@ -30,7 +30,9 @@ You can find all the information about our game on the following pages:
 6. [Art](Art)
 ### References
 [http://www.fightersgeneration.com/games/fatalfury.html](http://www.fightersgeneration.com/games/fatalfury.html)
+
 [https://gamefaqs.gamespot.com/neo/582037-fatal-fury/faqs/16445](https://gamefaqs.gamespot.com/neo/582037-fatal-fury/faqs/16445)
+
 https://wiki.neogeodev.org/index.php?title=Framerate
 
 https://snk.fandom.com/wiki/Neo_Geo_(system)
