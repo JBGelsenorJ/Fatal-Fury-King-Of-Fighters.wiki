@@ -732,7 +732,7 @@ Escape Footwork
 Poison Mist
 </td>
 <td>
-<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-izquierda.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/abajo-derecha.png"> + <img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/a.png">
 </td>
 </tbody>
 <tbody>
