@@ -22,14 +22,14 @@
 </ul>
 <li><a href="#Level-art">Level art</a></li>
 <ul>
-<li><a href="#1.-Pao-Pao-Cafe">Pao Pao Cafe </a></li>
-<li><a href="#2.-Sound-Beach">Sound Beach</a></li>
-<li><a href="#3.-Howard-Arena">Howard Arena</a></li>
-<li><a href="#4.-The-West-Subway">The West Subway</a></li>
-<li><a href="#5.-Happy-Park">Happy Park</a></li>
-<li><a href="#6.-Dream-Amusement-Park">Dream Amusement Park</a></li>
-<li><a href="#7.-South-Town-Village">South Town Village</a></li>
-<li><a href="#8.-Geese-building">Geese building</a></li>
+<li><a href="#1-pao-pao-cafe">Pao Pao Cafe</a></li>
+<li><a href="#2-Sound-Beach">Sound Beach</a></li>
+<li><a href="#3-Howard-Arena">Howard Arena</a></li>
+<li><a href="#4-The-West-Subway">The West Subway</a></li>
+<li><a href="#5-Happy-Park">Happy Park</a></li>
+<li><a href="#6-Dream-Amusement-Park">Dream Amusement Park</a></li>
+<li><a href="#7-South-Town-Village">South Town Village</a></li>
+<li><a href="#8-Geese-building">Geese building</a></li>
 </ul>
 <li><a href="#Additional-Art">Additional art</a></li>
 </ul>
