@@ -62,7 +62,7 @@ Adobe Photoshop and Audition: https://www.adobe.com/es/creativecloud/catalog/des
 ### Special Thanks
 This work couldn't be possible without the hard-workers from other Fatal Fury: King of Fighters recreation teams, check out their work:
 
-INVICTA: https://github.com/nurialp12/INVICTA_Project1/wiki
+RandomCali studio: https://github.com/nurialp12/INVICTA_Project1/wiki
 
 NIKANIS: https://github.com/NIKANIS/PROJECT-I-/wiki
 
