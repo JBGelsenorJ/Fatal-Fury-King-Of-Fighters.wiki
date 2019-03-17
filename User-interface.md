@@ -13,7 +13,7 @@
 <li><a href="#8-tip-cinematic">Tip Cinematic</a></li>
 <li><a href="#9-end-gamecredits">End Game/Credits</a></li>
 <li><a href="#10-character-cinemathic">Character Cinemathic</a></li>
-<li><a href="#11-ranking">Ranking</a></li>
+<li><a href="#11-ui-navigation">Ranking</a></li>
 </ul>
 <li><a href="#Hud-analysis">HUD Analysis</a></li>
 <li><a href="#technical-profile">UI Navigation</a></li>
@@ -108,3 +108,40 @@ At the top of the page starting from the left there is a photography of your cha
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/8.First_Map/fatfury1068.png?raw=true" width="500">
 
 ## UI Navigation
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW_Mesa%20de%20trabajo%201.png" width="500">
+
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-02.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-03.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-04.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-05.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-06.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-07.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-08.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-09.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-10.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-11.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-12.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-13.png" width="500">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-14.png" width="500">
+
+
+
+
+
+
+
+
