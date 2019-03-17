@@ -198,7 +198,7 @@ Don't try to get in Michael's face and match him blow for blow unless your block
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-duck.png)
 
 **_Fighting style:_**
-Duck King, is one of the most balanced enemies. His offense consists mostly of spinning and flying kicks, a sliding kick from the ground, and a powerful aerial rolling body attack. 
+Duck King is pretty balanced. His offense consists mostly of spinning and flying kicks, a sliding kick from the ground, and a powerful aerial rolling body attack. 
 
 **_Weakness:_**
 His main weakness is that he can get himself in trouble for being too aggreive.  Your best counter is a throw, if Duck lands close enough. Once knocked down, Duck can be victimized by a long range B attack as he stands up.  
@@ -211,7 +211,7 @@ Duck's rolling body attack dangerous, it is pretty much invulnerable. Once block
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-tung.png)
 
 **_Fighting style:_**
-Tung Fu Rue is two different characters.  He starts out as an unassuming little old man, but after taking a few hits he changes into a musculated old man.  He transforms into his roid rage form after you knock him down to about 75% health.  He transforms back to geezer form at about 25% health.
+Tung Fu Rue is two different characters.  At the beggining he is a wise old man, but after taking a few hits he changes into a musculated old man.  He transforms into this bane-like form after you knock him down to about 75% health.  He transforms back to the old man form at about 25% health.
 During Tung's transformation into a gigantic twisted freak, he is invulnerable except for a little amount of time after changing.
 
 **_Weakness:_**
