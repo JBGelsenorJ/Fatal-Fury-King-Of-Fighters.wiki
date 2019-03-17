@@ -255,30 +255,27 @@ The juiced-up Hwa Jai is stronger and faster than he was in the beginning, but i
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terri-vs-raiden.png)
 
 **_Fighting style:_**
-Raiden is a tremendous masked wrestler, and almost impossible to take down in a stand up fight.  Both his range and power are incredible, and he's not nearly as slow as you'd expect.  Aside from his punch and ground kick, he has a throw with absurdly long range, a grab and choke maneuver, a flying body splash, and the ability to spit a cloud of damaging mist.
+Raiden is a tremendous masked wrestler. He has a lot of range and deals a lot of damage.  Aside from his punch and ground kick, he has a throw with absurdly long range, a flying body splash, and the ability to spit a cloud of damaging mist.
 
 **_Weakness:_**
-So, as an overview, you should never walk or jump at Raiden.  You should only approach him with a row jump or one of the specials listed above.  Otherwise, let him come to you and throw him.  Sometimes you'll find that Raiden is simply in the wrong range for one of these tactics, however; in that case, block and look for an opening to back away.  If you get cornered, try to knock Raiden down with a special.  This won't be easy, but it is preferable to trying to match the big guy blow for blow.  Once in a while a desperate combo of regular moves will catch him off guard, but this is in no way dependable and should only be used if you're having trouble using a special.
+Don't be reckless. Play safe and wait for some opens when he comes to atack you. Try to avoid his mist.
 
 **_Strength:_**
-If you attack Raiden head on, he will likely make you regret it.  His throw is a particular danger up close; he can apply it from well outside of what most gamers think of as proper range.  Instead, it is best to keep your distance and counter Raiden with throws and special moves.  It is important that you learn the range of Raiden's mist attack; you want to play just outside of that range, waiting for the big guy to give you an opening.
+His throw is a particular danger; he can do it from well farther than you may think. Try to be as far from him as you can.
 
 ### Phase 4 - _Billy Kane_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-billy.png)
 
 **_Fighting style:_**
-Billy's a punk with a bandanna, motorcycle boots, and a big red staff.  He is a dangerous fighter who will poke you to death while remaining well out of your range.  He has two special moves, one of which is his greatest strength and the other of which is his greatest weakness.
+Billy is the classical biker and he has big red staff.  He is a dangerous because he has a lot of range because of his staff.  His two specials can be the decisive ways to win the fight, one is pretty strong and the other is leaves him open for receiving damage.
 
 **_Weakness:_**
-In Billy's weak special, he throws his staff and sends it spinning at you.  If you happen to be jumping at the time, the move will knock you down, but otherwise it's a minor inconvenience at best.  While Billy's staff can hit a human being all day with no trouble, it shatters instantly when it hits the ground.  Without his weapon, Billy cowers with his hands over his face, which for some reason renders him invulnerable.  However, he cannot attack...he just stands there, being invulnerable.  This will end when a 
-green-suited fellow in the crowd - the same dickweed who gave Hwa Jai his power drink - throws Billy a new staff.  This is your chance to destroy Billy Kane.
+Try to throw him, when you do that he lost his staff, and that's his most dangerous thing, he won't have it for a few moments so try to punish him as much as you can.
 
-Billy leaps into the air to catch his new staff.  As he comes in for a landing, just walk right up and throw him.  As he hits the ground he will drop his staff again, where again it will shatter.  Green Suit throws him a new one, you throw him again, the staff shatters, and so forth.  You can easy spam this technique until Billy is done.
-Keep him off balance and always look for a throw opportunity.
 
 **_Strength:_**
-In Billy's strong special, he uses his staff to vault toward you and boot you in the head.  This move is fast and it hurts, and up close it seems unblockable.  The trick is, you have to press the joystick toward Billy to block the move, which takes pretty sharp timing.  You can also jump over Billy as he vaults, but you won't be able to get a clean counter in.  If Billy uses the move from long range you can block it normally, but it's tougher to get a counter.  Basically, at close range it's an automatic cross-up.
+His staff is the most dangerous thing, he has a lot of range because of this. 
 
 ### Final Phase - _Geese Howard_
 
