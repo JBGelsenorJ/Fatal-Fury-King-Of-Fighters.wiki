@@ -171,15 +171,16 @@ for a relatively easy win.  Each character is detailed below.
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-richard.png)
 
 **_Fighting style:_**
-A capoeira fighter. He kicks you from his hands and as he hangs from the ceiling, and he will jump you in a flurry of stretched legs. He also crouches frequently for low kicks.
+A capoeira fighter. He kicks you from his hands and as he hangs from the ceilin.
+ He also crouches frequently for low kicks.
 
 **_Weakness:_**
-Once you get used to their tactics, it's really not that hard. Your kick to the pinwheel can be blocked in a toss with little effort, and most of your regular movements can be filled with simple kicks.
-As a general rule, Richard is a victim of hurried movements like Zaneiken, Burning Knuckle or Slash Kick. You can use them almost anytime Richard is on the ground and some distance away from you.
+Once you get used to their tactics, it's really not that hard. 
+
+As a general rule, Richard is a victim of hurried movements. You can use them almost anytime Richard is on the ground and some distance away from you.
 
 **_Strength:_**
-Be careful of your squat kicks. When you jump and take the roof, do not try a counter unless it is out of reach; From there, the fireball is your best bet.
-A particular trick of Richard is to hit a handstand and simply stay there, lashing his legs continuously. This tactic denies your ability to throw it and makes standing movements difficult.
+Be careful and play safe, try to exploid his weakness and dont be reckless.
 
 ### _Michael Max:_
 
@@ -189,10 +190,10 @@ A particular trick of Richard is to hit a handstand and simply stay there, lashi
 Probably the easiest CPU enemy to beat, Michael Max is a boxer.  Michael's standing punches are fast and damaging and he has his own version of Joe Higashi's Hurricane Upper.
 
 **_Weakness:_**
-His attacks are easy to avoid. All you have to do is jump in on Michael with a kick, then follow up with a crouching strike. Rinse, repeat.  If you're using Joe, the sliding knee should again give you an especially easy time of it. None of the characters should have too much trouble.
+His attacks are easy to avoid. All you have to do is jump in on Michael with a kick, then follow up with a crouching strike. If you're using Joe, the sliding knee should again give you an especially easy time of it. None of the characters should have too much trouble.
 
 **_Strength:_**
-One word of warning:  don't try to get in Michael's face and match him blow for blow unless your blocking game is very good. His punches are as fast or faster than anything the player characters can put together.  It's also very hard to get a throw in on him. 
+Don't try to get in Michael's face and match him blow for blow unless your blocking game is very good. His punches are as fast or faster than anything the player characters can put together.  It's also very hard to get a throw in on him. 
 
 ### _Duck King:_
 
@@ -202,22 +203,22 @@ One word of warning:  don't try to get in Michael's face and match him blow for 
 Duck King, is one of the most balanced enemies. His offense consists mostly of spinning and flying kicks, a sliding kick from the ground, and a powerful aerial rolling body attack. 
 
 **_Weakness:_**
-His main weakness is his jump-in kick; it doesn't knock you back if it catches you on the ground, so even if you fail to block it, you can counter easily.  Your best counter is a throw, if Duck lands close enough. Once knocked down, Duck can be victimized by a long range B attack as he stands up.  
+His main weakness is that he can get himself in trouble for being too aggreive.  Your best counter is a throw, if Duck lands close enough. Once knocked down, Duck can be victimized by a long range B attack as he stands up.  
 
 **_Strength:_**
-Duck's rolling body attack is too dangerous, it is pretty much invulnerable. Once blocked, Duck will bounce off you into the back row. The second Duck bounces off your guard, hit the attack button to follow him into his new row.  Most likely, your row-switch attack will hit, and can be followed up by a quick crouching punch.
+Duck's rolling body attack dangerous, it is pretty much invulnerable. Once blocked, Duck will bounce off you into the back row. The second Duck bounces off your guard, hit the attack button to follow him into his new row.  Most likely, your row-switch attack will hit, and can be followed up by a quick crouching punch.
 
 ### _Tung Fu Rue:_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-tung.png)
 
 **_Fighting style:_**
-Tung Fu Rue is two different characters.  He starts out as an unassuming little old man, but after taking a few hits he changes into a hulking brute.  He transforms into his roid rage form after you knock him down to about 75% health.  He transforms back to geezer form at about 25% health.
-During Tung's transformation into a gigantic twisted freak, he is invulnerable.
+Tung Fu Rue is two different characters.  He starts out as an unassuming little old man, but after taking a few hits he changes into a musculated old man.  He transforms into his roid rage form after you knock him down to about 75% health.  He transforms back to geezer form at about 25% health.
+During Tung's transformation into a gigantic twisted freak, he is invulnerable except for a little amount of time after changing.
 
 **_Weakness:_**
-Jump-ins are the key to approaching the old man, and your best bet once you close the distance is to stay low and poke him with crouching shots.  Again, Joe's sliding knee is highly recommended.  Tung has a way of changing rows if you try to hit him with a special, but if you hit the attack button promptly, you will 
-jump after him.  Most of the time you will get a hit in this way, and often you can follow it up with a crouching strike.
+Going agressive is the key to beat Tung, and your best bet is get close and stay low and using crouching shots.  Again, Joe's sliding knee is highly recommended. 
+
 No matter which character you are playing, learn to time Tung's transformation so you can get a free hit or two on him at the moment his invulnerability wears off.
 
 Once you knock steroid Tung down to about 25% health, he will transform back into his geezer form, and from there it should be your fight.
