@@ -50,3 +50,12 @@ https://www.taringa.net/+imagenes/masami-obari-fatal-fury-art-book_12zr3g
 https://vgmdb.net/album/1927
 
 https://www.amazon.com/Fatal-Fury-Densetsu-Collection-Japanese/dp/B00LP2LNYY
+
+### Software used:
+
+Winkawaks (emulator) : https://www.winkawaks.org/
+
+Cubemedia 2 (The official website is no longer available): https://appnee.com/cube-media-player/
+
+Adobe Photoshop and Audition: https://www.adobe.com/es/creativecloud/catalog/desktop.html?promoid=PTYTQ77P&mv=other
+
