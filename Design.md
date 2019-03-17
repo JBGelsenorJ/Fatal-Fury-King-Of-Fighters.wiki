@@ -198,7 +198,7 @@ Don't try to get in Michael's face and match him blow for blow unless your block
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-duck.png)
 
 **_Fighting style:_**
-Duck King is pretty balanced. His offense consists mostly of spinning and flying kicks, a sliding kick from the ground, and a powerful aerial rolling body attack. 
+Duck King is pretty balanced. His offense consists mostly of kicks, he is pretty fast and can be a real threat if you play too much agressive
 
 **_Weakness:_**
 His main weakness is that he can get himself in trouble for being too aggreive.  Your best counter is a throw, if Duck lands close enough. Once knocked down, Duck can be victimized by a long range B attack as he stands up.  
