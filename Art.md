@@ -104,6 +104,10 @@ This book contains some of the artwork for both videogames and anime adaptations
 
 ### Geese Howard
 
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/Sprites/Character%20Sprites/Geese%20Howard/GeeseHoward1.png">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/Sprites/Character%20Sprites/Geese%20Howard/GeeseHoward2.png">
+
 ### Duck King
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/Sprites/Character%20Sprites/Duck%20King/Duck%20King.png">
