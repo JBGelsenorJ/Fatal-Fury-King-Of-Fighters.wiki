@@ -2,7 +2,7 @@
 ## Content
 <ul>
 <li><a href="#music">Music</a></li>
-<li><a href="#fx">FX</a></li>
+<li><a href="#fx">SFX</a></li>
 </ul>
 
 ## Music
@@ -32,6 +32,11 @@
 |*Win/Lose Records*|[Fatal Fury: King of Fighters - Battle Records](https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/Sound/MUSIC%5BOGG%5D/Fatal%20Fury%20King%20of%20Fighters%20-%20Battle%20Records.ogg)|![Record Screen](https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/36.Ranking_List/fatfury1667.png)|
 |*Game Over Screen*|[Fatal Fury: King of Fighters - Continue Game Over](https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/Sound/MUSIC%5BOGG%5D/Fatal%20Fury%20King%20of%20Fighters%20-%20Continue-Game%20Over.ogg)|![Insert Coin Continue Game Over](https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/37.Game_Over/fatfury1672.png)|
 ## FX
+
+<ul>
+<li>Voices</li>
+<li>FX</li>
+</ul>
 
 <blockquote>
 You can here return to:
