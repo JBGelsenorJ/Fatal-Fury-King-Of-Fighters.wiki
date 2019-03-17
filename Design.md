@@ -171,12 +171,10 @@ for a relatively easy win.  Each character is detailed below.
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-richard.png)
 
 **_Fighting style:_**
-A capoeira fighter. he hangs out from the ceiling and kicks you with his hands. He jumps a lot and uses a lot of kicks.
- He also crouches frequently for low kicks.
+A capoeira fighter. he hangs out from the ceiling and kicks you with his hands. He jumps a lot and uses a lot of kicks. He also crouches frequently for low kicks.
 
 **_Weakness:_**
 Once you get used to their tactics, it's really not that hard. 
-
 As a general rule, Richard is a victim of hurried movements. You can use them almost anytime Richard is on the ground and some distance away from you.
 
 **_Strength:_**
@@ -218,16 +216,12 @@ During Tung's transformation into a gigantic twisted freak, he is invulnerable e
 
 **_Weakness:_**
 Going agressive is the key to beat Tung, and your best bet is get close and stay low and using crouching shots.  Again, Joe's sliding knee is highly recommended. 
-
 No matter which character you are playing, learn to time Tung's transformation so you can get a free hit or two on him at the moment his invulnerability wears off.
-
 Once you knock steroid Tung down to about 25% health, he will transform back into his geezer form, and from there it should be your fight.
 
 **_Strength:_**
 In geezer form, Tung is deceptively strong.  He has no projectiles and no moves that send him hurtling across the screen, but his punches and kicks have very high priority and take off noticeable chunks of damage.  In addition, he's so short that most of your regular standing moves will whiff right over his head. 
-
 During Tung's transformation into a gigantic twisted freak, he is invulnerable.  The change takes a couple of seconds, after which he will assume his fighting stance; at that point, he can again be hit.
-
 You cannot throw Tung in his giant freak form.  In addition, he gains a projectile (a hellish big one at that) and hurricane kick sort of move where he flies at you spinning with both arms extended.  
 
 
@@ -237,14 +231,12 @@ You cannot throw Tung in his giant freak form.  In addition, he gains a projecti
 
 **_Fighting style:_**
 Hwa Jai is another Muay Thai stylist. He has Joe's basic moves and after taking a few hits, he gains a special called the Rocket, an improved version of the Tiger Knee.
-
 At the beginning of the match, Hwa Jai isn't much of a problem.  He throws a few punches and kicks, and occasionally leaps in with a punch.  Once you get him to about 70% health, a green-suited man throws him a bottle of some dubious liquid. Hwa Jai turns invulnerable as he catches the bottle and chugs it.  Once he's done he becomes vulnerable again, but his skin turns red, he starts drooling, and he gains the ability to use the Rocket maneuver.
 
 **_Weakness:_**
 The first thing you want to do is weaken Hwa Jai as much as possible before he juices up.  The best recipe for this is a pair of throws.  Two throws in a row will have Hwa Jai at a mere 50% health before he starts 
 rocketing around the screen.  Your best bet for a throw is right after Hwa Jai jumps in with a punch; then you can do it cleanly.
 Once again, Joe has an especial advantage in this fight.  While Hwa Jai is sucking down his joy juice, you can set him up to receive some rapid fire punches once he becomes vulnerable again.  With proper timing, this move can finish Hwa Jai before he can do anything.  You will have to practice this a few times until you finally get the timing of it exactly right.
-
 If you're playing as a Terry or if you miss the timing on Joe's rapid fire punch, you'll have to take Hwa Jai down the old fashioned way.  Don't give the guy any breathing room at all!  You have to keep the pressure on him at all times or he'll just Rocket you to death.  Stay close to him and throw quick strikes to stuff the Rocket before Hwa Jai can launch it.  If you're Andy, look for an opening to hit the Zaneiken, and give Hwa Jai a taste of his own medicine.
 
 **_Strength:_**
@@ -286,17 +278,13 @@ Here he is, the final boss. He doesn't look too bad; he's a moderately sized blo
 
 **_Strength:_**
 The Reppuken, Geese's projectile attack. It looks just like Terry's Power Wave, except it's blue in color, much faster, travels the entire length of the screen, and does somewhere around 40% of you healt as damage.  Geese can only have one Reppuken onscreen at the time, but they are so fast.
-
 The infuriating Ateminage is Geese's all purpose counter. You'll be tossing a move at Geese, any move at all other than a fireball or a throw, and suddenly you will freeze for a second and Geese will throw you for heavy damage.  That's it, that's all there is to the move.
 
 **_Weakness:_**
 The best way to beat this character is to play defensive until you se an opening, don't go greedy or agressive just stay calm and wait.
-
 There are basically two ways to deal with Geese, and both of them require careful timing.  The best method is to cautiously approach him, still ready to block at any moment, and throw him. Try not to use any regular moves or specials, as Geese is too likely block them.
-  
 Your best bet is to just stand there and block. Eventually Geese will get tired of Reppukens 
 and try some of his other moves.
-
 You can get an easy throw on Geese if he tries to hit you with a jump kick.  Blocking the move leaves you in perfect throw range almost every time.
 If Geese starts walking backwards as you approach him, he's yours.  March right up to him and throw him down hard.
 
