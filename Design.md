@@ -154,24 +154,23 @@ for a relatively easy win.  Each character is detailed below.
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-richard.png)
 
-**_Fighting style:_**
-A deceptive Capoeira fighter. He kicks at you from handstands and while hanging from the ceiling, and will leap at you in a spinning flurry of outstretched legs. He also crouches frequently for low kicks.  
+** _ Fighting style: _ **
+A capoeira fighter. He kicks you from his hands and as he hangs from the ceiling, and he will jump you in a flurry of stretched legs. He also crouches frequently for low kicks.
 
-**_Weakness:_**
-Once you get used to his tactics, he's really not so tough. His jump-in pinwheel kick can be blocked into a throw with little effort, and most of his regular moves can be stuffed with simple standing A punches. 
-If you're playing as Joe, try to punish Richard with a series of sliding knees. Do it until Richard gets the message and rights himself. If you are Terry or Andy, crouching punches work reasonably well.
-As a general rule, Richard is a victim for rushing moves like the Zaneiken, Burning Knuckle, or Slash Kick.  You can use these almost anytime Richard is on the ground and at a distance from you.
+** _ weakness: _ **
+Once you get used to their tactics, it's really not that hard. Your kick to the pinwheel can be blocked in a toss with little effort, and most of your regular movements can be filled with simple kicks.
+As a general rule, Richard is a victim of hurried movements like Zaneiken, Burning Knuckle or Slash Kick. You can use them almost anytime Richard is on the ground and some distance away from you.
 
-**_Strength:_**
-Take care of his crouching kicks. When he jumps up and grabs the ceiling, don't try for a counter unless you are out of his range; from there, a fireball is your best bet.
-One particular trick of Richard's is to hit a handstand and just stay there, lashing his legs out continuously.  This tactic negates your ability to throw him and makes standing moves difficult. 
+** _ Strength: _ **
+Be careful of your squat kicks. When you jump and take the roof, do not try a counter unless it is out of reach; From there, the fireball is your best bet.
+A particular trick of Richard is to hit a handstand and simply stay there, lashing his legs continuously. This tactic denies your ability to throw it and makes standing movements difficult.
 
 ### _Michael Max:_
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-michael.png)
 
 **_Fighting style:_**
-Probably the easiest CPU enemy to beat, Michael Max is a mean looking boxer who takes you on by the seashore.  Michael's standing punches are fast and damaging and he has his own version of Joe Higashi's Hurricane Upper (the perhaps more accurately named Tornado Upper).
+Probably the easiest CPU enemy to beat, Michael Max is a boxer.  Michael's standing punches are fast and damaging and he has his own version of Joe Higashi's Hurricane Upper.
 
 **_Weakness:_**
 His attacks are easy to avoid. All you have to do is jump in on Michael with a kick, then follow up with a crouching strike. Rinse, repeat.  If you're using Joe, the sliding knee should again give you an especially easy time of it. None of the characters should have too much trouble.
@@ -187,10 +186,10 @@ One word of warning:  don't try to get in Michael's face and match him blow for 
 Duck King, is one of the most balanced enemies. His offense consists mostly of spinning and flying kicks, a sliding kick from the ground, and a powerful aerial rolling body attack. 
 
 **_Weakness:_**
-His main weakness is his jump-in kick; it doesn't knock you back if it catches you on the ground, so even if you fail to block it, you can counter easily.  Your best counter is a throw, if Duck lands close enough.  Once knocked down, Duck can be victimized by a long range B attack as he stands up.  
+His main weakness is his jump-in kick; it doesn't knock you back if it catches you on the ground, so even if you fail to block it, you can counter easily.  Your best counter is a throw, if Duck lands close enough. Once knocked down, Duck can be victimized by a long range B attack as he stands up.  
 
 **_Strength:_**
-More dangerous is Duck's rolling body attack; it is pretty much invulnerable.  Once blocked, Duck will bounce off you into the back row (or the front row, if you're fighting in the back one).  The second Duck bounces off your guard, hit the attack button to follow him into his new row.  Most likely, your row-switch attack will hit, and can be followed up by a quick crouching punch.
+Duck's rolling body attack is too dangerous, it is pretty much invulnerable. Once blocked, Duck will bounce off you into the back row. The second Duck bounces off your guard, hit the attack button to follow him into his new row.  Most likely, your row-switch attack will hit, and can be followed up by a quick crouching punch.
 
 ### _Tung Fu Rue:_
 
@@ -269,22 +268,20 @@ In Billy's strong special, he uses his staff to vault toward you and boot you in
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-geese.png)
 
 **_Fighting style:_**
-Here he is, it's the big man himself, and he makes every other bad guy on this list seem about as tough as a wayward gang of Care Bears.  He doesn't look too bad; he's a moderately sized blonde man in a gi and hakama pants.  In addition, he only has two special moves...but let me tell you right now, they are more than enough to get the job done.
+Here he is, the final boss. He doesn't look too bad; he's a moderately sized blonde man in a gi and hakama pants.  In addition, he only has two special moves...but let me tell you right now, they are more than enough to get the job done.
 
 **_Strength:_**
-First off is the Reppuken, Geese's projectile attack.  It looks just like Terry's Power Wave, except it's blue in color, much faster, travels the entire length of the screen, and does somewhere around 40% damage!  Geese can only have one Reppuken onscreen at a time, but they are so fast it will seem like he is throwing them in full autofire.  The move has absolutely zero recovery time; if you try to jump over it and boot Geese in the head, you are liable to meet the Ateminage, Geese's second special move.
+The Reppuken, Geese's projectile attack.  It looks just like Terry's Power Wave, except it's blue in color, much faster, travels the entire length of the screen, and does somewhere around 40% damage!  Geese can only have one Reppuken onscreen at a time, but they are so fast.  The move has absolutely zero recovery time; if you try to jump over it and boot Geese in the head, you are liable to meet the Ateminage, Geese's second special move.
 
-The infuriating Ateminage is Geese's all purpose counter.  You never see it coming, it just kinda happens.  You'll be tossing a move at Geese, any move at all other than a fireball or a throw, and suddenly you will freeze for a second and Geese will throw you for heavy damage.  That's it, that's all there is to the move.  There are a few ways around it, which will be discussed below.
+The infuriating Ateminage is Geese's all purpose counter. You'll be tossing a move at Geese, any move at all other than a fireball or a throw, and suddenly you will freeze for a second and Geese will throw you for heavy damage.  That's it, that's all there is to the move.
 
 **_Weakness:_**
-The major rule when fighting Geese is DEFENSE.  Always be ready to block!  Never jump at him...jump-in attacks are not defensive.  Stand your ground and stay on full alert at all times, ready to block at the drop of hat.  With Geese, you must choose your moment to strike very carefully.
+The major rule when fighting Geese is DEFENSE, Never jump at him. Stand your ground and stay on full alert at all times, ready to block at the drop of hat.  With Geese, you must choose your moment to strike very carefully.
 
-There are basically two ways to deal with Geese, and both of them require careful timing.  The best method is to cautiously approach him, still ready to block at any moment, and throw him.  That's right, just walk up and throw the guy.  When you get close enough, he will typically try for a spinning kick, but you can usually get the throw in beforehand.  Don't use any regular moves or specials, as Geese is too likely to use the Ateminage on you.
+There are basically two ways to deal with Geese, and both of them require careful timing.  The best method is to cautiously approach him, still ready to block at any moment, and throw him. When you get close enough, he will typically try for a spinning kick, but you can usually get the throw in beforehand.  Don't use any regular moves or specials, as Geese is too likely to use the Ateminage on you.
   
-Your best bet is to just stand there and block.  Although a blocked Reppuken takes off about 5% damage, you'll have to grin and bear it.  Eventually Geese will get tired of Reppukens and try some of 
+Your best bet is to just stand there and block.  Although a blocked Reppuken takes off about 5% damage. Eventually Geese will get tired of Reppukens and try some of 
 his other moves.
-
-Study Geese as you fight him.  You want to learn what the Reppuken animation looks like so you can block it the second he starts to toss one.  If you can do that, you can approach Geese and set him up for a throw.
 
 You can get an easy throw on Geese if he tries to hit you with a jump kick.  Blocking the move leaves you in perfect throw range almost every time.
 If Geese starts walking backwards as you approach him, he's yours.  March right up to him and throw him down hard.
