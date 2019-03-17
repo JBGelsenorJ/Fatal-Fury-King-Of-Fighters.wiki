@@ -130,6 +130,8 @@ This book contains some of the artwork for both videogames and anime adaptations
 
 ### Tung Fu Rue
 
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/Sprites/Character%20Sprites/Tung%20Fu%20Rue/Tung%20Fu%20Rue.png">
+
 > If you want to check al de UI sprites you can do it here: https://github.com/JBGelsenorJ/Proyecto1-Citm/tree/Wiki_Assets/Source/UI
 
 ## Level art
