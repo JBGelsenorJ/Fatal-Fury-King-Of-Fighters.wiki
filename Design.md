@@ -4,7 +4,7 @@
 <li><a href="#narrative-structure">Narrative Structure</a></li>
 <ul>
 <li><a href="#game-background">Game Background</a></li>
-<li><a href="#characters-biography">Characters Biography</a></li>
+<li><a href="#characters-biography--collision-layouts">Characters Biography & Collision Layouts</a></li>
 <ul>
 <li><a href="#terry-bogard">Terry Bogard</a></li>
 <li><a href="#andy-bogard">Andy Bogard</a></li>
@@ -69,7 +69,7 @@ However, the road will not be easy. Geese Howard, in his effort to stay on top, 
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/WikiImages/fatfury1intro-classicterry.jpg)
 
-### Characters biography
+### Characters Biography & Collision Layouts
 
 ### **_Terry Bogard:_**
 
