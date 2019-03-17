@@ -12,11 +12,11 @@
 <li><a href="#7-bonus-round">Bonus Round</a></li>
 <li><a href="#8-tip-cinematic">Tip Cinematic</a></li>
 <li><a href="#9-end-gamecredits">End Game/Credits</a></li>
-<li><a href="#10-character-cinemathic">Character Cinemathic</a></li>
-<li><a href="#11-ui-navigation">Ranking</a></li>
+<li><a href="#10-character-cinematic">Character Cinematic</a></li>
+<li><a href="#11-ranking">Ranking</a></li>
 </ul>
 <li><a href="#Hud-analysis">HUD Analysis</a></li>
-<li><a href="#technical-profile">UI Navigation</a></li>
+<li><a href="#ui-navigation">UI Navigation</a></li>
 </ul>
 
 ## Game Workflow
@@ -85,9 +85,9 @@ When you defeat the boss, the game ends and it appears a cinematic telling you t
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/33.Staff_Credits/fatfury1514.png?raw=true" width="500">
 
-### 10. Character Cinemathic
+### 10. Character Cinematic
 
-When the creadits finish appears a "Credit Cinemathic" of all the characters that appears in the game.
+When the creadits finish appears a "Credit Cinematic" of all the characters that appears in the game.
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/34.All_Characters_Cinematic/fatfury1579.png?raw=true" width="500">
 
@@ -139,7 +139,14 @@ At the top of the page starting from the left there is a photography of your cha
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/WORKFLOW/UYGAMEFLOW-14.png" width="500">
 
 
+<blockquote>
+You can here return to:
 
+[Home](Home)
+
+<a href="#user-interface">Up</a>
+
+</blockquote>
 
 
 
