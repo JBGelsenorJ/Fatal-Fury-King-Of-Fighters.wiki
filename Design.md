@@ -36,6 +36,9 @@
 </ul>
 <li><a href="#gameplay">Gameplay</a></li>
 <ul>
+<li><a href="#gameplay-mechanics">Gameplay Mechanics</a></li>
+<li><a href="#rules">Rules</a></li>
+<li><a href="#states--conditions">States & Conditions</a></li>
 <li><a href="#controls--character-combos">Controls & Character Combos</a></li>
 <ul>
 <li><a href="#basic-moves">Basic Moves</a></li>
@@ -313,7 +316,7 @@ There are no battle limits, all the stage is playable, so you can't be dequalifi
 
 
 
-## Controls & Character Combos
+### Controls & Character Combos
 
 ### Basic Moves
 
