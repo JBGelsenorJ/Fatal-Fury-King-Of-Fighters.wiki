@@ -5,13 +5,13 @@
 <ul>
 <li><a href="#1-neogeo-intro">NeoGeo Intro</a></li>
 <li><a href="#2-fatal-fury-intro">Fatal Fury Intro</a></li>
-<li><a href="#3-start screen">Start Screen</a></li>
-<li><a href="#4-demonstration">Demonstration/How to play</a></li>
+<li><a href="#3-start-screen">Start Screen</a></li>
+<li><a href="#4-demonstrationhow-to-play">Demonstration/How to play</a></li>
 <li><a href="#5-map-order">Map Order</a></li>
 <li><a href="#6-geese-howard">Geese Howard</a></li>
 <li><a href="#7-bonus-round">Bonus Round</a></li>
-<li><a href="#8-tip-round">Tip Round</a></li>
-<li><a href="#9-end-game/credits">End Game/Credits</a></li>
+<li><a href="#8-tip-cinematic">Tip Cinematic</a></li>
+<li><a href="#9-end-gamecredits">End Game/Credits</a></li>
 <li><a href="#10-character-cinemathic">Character Cinemathic</a></li>
 <li><a href="#11-ranking">Ranking</a></li>
 </ul>
