@@ -13,7 +13,7 @@
 <li><a href="#Joe-Higashi">Joe Higashi</a></li>
 <li><a href="#Michael-Max">Michael Max</a></li>
 <li><a href="#Rayden">Rayden</a></li>
-<li><a href="#Geese-Howard">Geese</a></li>
+<li><a href="#Geese-Howard">Geese Howard</a></li>
 <li><a href="#Duck-King">Duck King</a></li>
 <li><a href="#Hwa-Jai">Hwa Jai</a></li>
 <li><a href="#Billy-Kane">Billy Kane</a></li>
