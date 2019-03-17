@@ -288,11 +288,29 @@ If Geese starts walking backwards as you approach him, he's yours.  March right 
 
 ## Gameplay
 
-*describe the mechanics
+### Gameplay Mechanics
 
-*rules
+The gameplay follows the typical fighting games mechanic. The player fights against an opponent in the best matches in two out of three rounds. The video game controls consist of an eight-way command (Joystick) and three attack buttons: hit (A), kick (B) and throw (C). Each of the playable characters has special techniques and combos that you can do entering specific commands in combination with the command and buttons.
 
-*states
+The new implemented mechanic of Fatal Fury was the addition of battles of two lines. Many stages presented two rows, a bottom row and a foreground row. Players can switch between rows at any time other than single player mode, where they have to wait for the CPU opponent to change the rows before they can do so in almost every stage. However, the player is not obligated to do so.
+
+When a second player joins during the middle of a player's fight, instead of postponing the current battle for a match between the two players, the game will cause both players to join the current CPU opponent in a game of two against one. in a fight before his battle takes place. Each round have different background, as the rounds are passed, the weather changes and the it is getting dark.
+
+Some of the enemie characters have battle transformation, when that enemies have low HP (Health Points) they have a power-up. For example, Tung becomes bigger and stronger, Hwa drinking an unknown substance becomes faster and obtains a new technique.
+
+After every second encounter in the single-player tournament, the player will participate in a bonus round mini-game that involves an arm wrestling match against a machine. The player must press the A button quickly to win that mini-game.
+
+### Rules
+
+Each player has a Health Points Bar, when one of the players' bar runs out he loses the round.
+
+It is a best of three match, so if a player reach 2 rounds won he will win the match.
+
+There are no battle limits, all the stage is playable, so you can't be dequalified for that reason.
+
+### States & Conditions
+
+
 
 
 ## Controls & Character Combos
