@@ -313,7 +313,126 @@ There are no battle limits, all the stage is playable, so you can't be dequalifi
 
 ### States & Conditions
 
-
+<table>
+<thead>
+<tr>
+<th align="center">Sign</th>
+<th align="center">Explanation</th>
+</tr>
+</thead>
+<tbody>
+<td>
+Overhead
+</td>
+<td>
+The move must be blocked standing
+</td>
+</tbody>
+<tbody>
+<td>
+Juggle
+</td>
+<td>
+The move throws up the opponent
+</td>
+</tbody>
+<tbody>
+<td>
+OTG
+</td>
+<td>
+The move hits knocked down players
+</td>
+</tbody>
+<tbody>
+<td>
+N
+</td>
+<td>
+Neutral: don't press any button
+</td>
+</tbody>
+<tbody>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/stun.png">
+</td>
+<td>
+The move stuns the opponent
+</td>
+</tbody>
+<tbody>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/stop.png">
+</td>
+<td>
+The move paralizes the opponent
+</td>
+</tbody>
+<tbody>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/neutraliza-proyectiles.png">
+</td>
+<td>
+The move cancels projectiles
+</td>
+</tbody>
+<tbody>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/refleja-proyectiles.png">
+</td>
+<td>
+The move reflects projectiles
+</td>
+</tbody>
+<tbody>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/info.png">
+</td>
+<td>
+Information about character movements
+</td>
+</tbody>
+<tbody>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/hyper-armor.png">
+</td>
+<td>
+The move has defensive properties
+</td>
+</tbody>
+<tbody>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/imparable.png">
+</td>
+<td>
+The move can't be blocked
+</td>
+</tbody>
+<tbody>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/nota.png">
+</td>
+<td>
+Interesting notes or tips
+</td>
+</tbody>
+<tbody>
+<td>
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/advertencia.png">
+</td>
+<td>
+Risks to consider about the move
+</td>
+</tbody>
+<tbody>
+<td>
+WA
+</td>
+<td>
+The move push the opponent to stage limit
+</td>
+</tbody>
+</table>
 
 
 ### Controls & Character Combos
