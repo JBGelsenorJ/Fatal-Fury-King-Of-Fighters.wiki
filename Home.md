@@ -59,3 +59,13 @@ Cubemedia 2 (The official website is no longer available): https://appnee.com/cu
 
 Adobe Photoshop and Audition: https://www.adobe.com/es/creativecloud/catalog/desktop.html?promoid=PTYTQ77P&mv=other
 
+### Special Thanks
+This work couldn't be possible without the other hard-workers from other Fatal Fury: King of Fighters recreation teams, check out their work:
+
+INVICTA: https://github.com/nurialp12/INVICTA_Project1/wiki
+
+NIKANIS: https://github.com/NIKANIS/PROJECT-I-/wiki
+
+BaldosaStudios: https://github.com/oscarroyo4/Proyecto_1_BaldosaStudios/wiki
+
+Thank you guys! 
