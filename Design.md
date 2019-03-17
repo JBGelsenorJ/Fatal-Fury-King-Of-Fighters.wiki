@@ -171,7 +171,7 @@ for a relatively easy win.  Each character is detailed below.
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-richard.png)
 
 **_Fighting style:_**
-A capoeira fighter. He kicks you from his hands and as he hangs from the ceilin.
+A capoeira fighter. he hangs out from the ceiling and kicks you with his hands. He jumps a lot and uses a lot of kicks.
  He also crouches frequently for low kicks.
 
 **_Weakness:_**
