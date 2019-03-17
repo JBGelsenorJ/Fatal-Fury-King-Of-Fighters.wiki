@@ -154,14 +154,14 @@ for a relatively easy win.  Each character is detailed below.
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-richard.png)
 
-** _ Fighting style: _ **
+**_Fighting style:_**
 A capoeira fighter. He kicks you from his hands and as he hangs from the ceiling, and he will jump you in a flurry of stretched legs. He also crouches frequently for low kicks.
 
-** _ weakness: _ **
+**_Weakness:_**
 Once you get used to their tactics, it's really not that hard. Your kick to the pinwheel can be blocked in a toss with little effort, and most of your regular movements can be filled with simple kicks.
 As a general rule, Richard is a victim of hurried movements like Zaneiken, Burning Knuckle or Slash Kick. You can use them almost anytime Richard is on the ground and some distance away from you.
 
-** _ Strength: _ **
+**_Strength:_**
 Be careful of your squat kicks. When you jump and take the roof, do not try a counter unless it is out of reach; From there, the fireball is your best bet.
 A particular trick of Richard is to hit a handstand and simply stay there, lashing his legs continuously. This tactic denies your ability to throw it and makes standing movements difficult.
 
