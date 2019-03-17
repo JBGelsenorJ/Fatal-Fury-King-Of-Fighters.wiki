@@ -42,3 +42,7 @@ https://en.wikipedia.org/wiki/Neo_Geo_(system)
 https://strategywiki.org/wiki/Fatal_Fury/Moves
 
 http://www.arcade-fighter.com/af/guias/fatal-fury-king-of-fighters.php
+
+https://snk.fandom.com/wiki/Main_Page
+
+https://www.taringa.net/+imagenes/masami-obari-fatal-fury-art-book_12zr3g
