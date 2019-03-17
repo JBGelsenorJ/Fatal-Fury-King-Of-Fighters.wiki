@@ -46,3 +46,7 @@ http://www.arcade-fighter.com/af/guias/fatal-fury-king-of-fighters.php
 https://snk.fandom.com/wiki/Main_Page
 
 https://www.taringa.net/+imagenes/masami-obari-fatal-fury-art-book_12zr3g
+
+https://vgmdb.net/album/1927
+
+https://www.amazon.com/Fatal-Fury-Densetsu-Collection-Japanese/dp/B00LP2LNYY
