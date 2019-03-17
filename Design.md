@@ -220,7 +220,7 @@ No matter which character you are playing, learn to time Tung's transformation s
 Once you knock steroid Tung down to about 25% health, he will transform back into his geezer form, and from there it should be your fight.
 
 **_Strength:_**
-In his strong form, Tung is very strong.  He has to be very close range to hit you in his first form.
+In his strong form, Tung deals a lot of damage.  He has to be very close range to hit you in his first form.
 During his transformation, he is invulnerable.  The change takes a couple of seconds, after which he will assume his fighting stance; at that point, he can again be hit.
 You cannot throw Tung in his giant freak form.  In addition, he gains a range ability and hurricane kick sort of move where he flies at you spinning with both arms extended.  
 
