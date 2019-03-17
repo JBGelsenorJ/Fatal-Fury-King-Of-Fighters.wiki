@@ -77,6 +77,9 @@ However, the road will not be easy. Geese Howard, in his effort to stay on top, 
 
 He is a street fighter who studied several fighting styles, forming his own. He spent his youth challenging stronger rivals, and later, he trained with Master Tung with his brother Andy.
 
+**_Collision Layout:_**
+
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Source/Sprites/Character%20Sprites/Terry%20Bogard/Hitbox_Terry.png">
 
 ### **_Andy Bogard:_**
 
@@ -84,11 +87,20 @@ He is a street fighter who studied several fighting styles, forming his own. He 
 
 Andy is one of the adopted sons of Jeff Bogard. When Geese killed his father, he decided to perfect the Shiranui-Ryuu, Ninjutsu and Koppouken, thanks to Mai's grandfather.
 
+**_Collision Layout:_**
+
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Source/Sprites/Character%20Sprites/Andy%20Bogard/hitboxes.png">
+
+
 ### **_Joe Higashi:_**
 
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/joe_faf.jpg)
 
 Muay Thai champion who returns to Southtown to investigate a terrible threat. He officially has a relationship with Lilly Kane, which his brother Billy Kane totally disapproves.
+
+**_Collision Layout:_**
+
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Source/Sprites/Character%20Sprites/Joe%20Higashi/Hitbox_Joe_Higashi.png">
 
 ### **_Billy Kane:_**
 
@@ -101,6 +113,10 @@ He is the bodyguard and right hand of Geese Howard, a very feared criminal in So
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/duck_faf.jpg)
 
 Duck King developed a unique fighting style after losing against Terry in a street fight. He often likes to visit nightclubs or the Pao Pao Cafe.
+
+**_Collision Layout:_**
+
+<img src="https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Source/Sprites/Character%20Sprites/Duck%20King/Hitbox_DuckKing.png">
 
 ### **_Tung Fu Rue:_**
 
