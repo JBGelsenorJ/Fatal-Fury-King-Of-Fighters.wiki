@@ -42,6 +42,10 @@ Main trio:
 
 ### Characters
 
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/fatalfury1-early-character-concept-sketches.jpg" width="300">
+
+> Early concept art with later discarded characters
+
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/Terry-ff.jpg" width="300">
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/Andy_Bogard.jpg" width="300">
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/Joehff1.jpg" width="300">
@@ -122,6 +126,14 @@ Covers of the game:
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/cover-ff1-neogeojb9saj.jpg" width="300">
 
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/ff-back.jpg" width="300">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/ff-md.jpg" width="300">
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/fatalfury-snes-box.jpg" width="300">
+
+***
+
 Prologue comic:
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/ff-pro1.jpg" width="300">
@@ -138,9 +150,11 @@ Prologue comic:
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/ff-pro6.jpg" width="300">
 
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/CD.jpg" width="300">
 
+> Soundtrack CD 
 
-
+***
 
 
 
