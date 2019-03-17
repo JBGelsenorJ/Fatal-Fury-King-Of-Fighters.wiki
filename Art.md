@@ -219,7 +219,7 @@ Prologue comic:
 
 <img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/ff-pro6.jpg" width="300">
 
-<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/CD.jpg" width="300">
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/concept%20art/CD.jpg" width="500">
 
 > Soundtrack CD 
 
