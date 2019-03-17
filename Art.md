@@ -21,6 +21,16 @@
 <li><a href="#Tung-Fu-Rue">Tung Fu Rue</a></li>
 </ul>
 <li><a href="#Level-art">Level art</a></li>
+<ul>
+<li><a href="#1.-Pao-Pao-Cafe">Pao Pao Cafe </a></li>
+<li><a href="#2.-Sound-Beach">Sound Beach</a></li>
+<li><a href="#3.-Howard-Arena">Howard Arena</a></li>
+<li><a href="#4.-The-West-Subway">The West Subway</a></li>
+<li><a href="#5.-Happy-Park">Happy Park</a></li>
+<li><a href="#6.-Dream-Amusement-Park">Dream Amusement Park</a></li>
+<li><a href="#7.-South-Town-Village">South Town Village</a></li>
+<li><a href="#8.-Geese-building">Geese building</a></li>
+</ul>
 <li><a href="#Additional-Art">Additional art</a></li>
 </ul>
 
@@ -116,7 +126,62 @@ This book contains some of the artwork for both videogames and anime adaptations
 
 ### Tung Fu Rue
 
+> If you want to check al de UI sprites you can do it here: https://github.com/JBGelsenorJ/Proyecto1-Citm/tree/Wiki_Assets/Source/UI
+
 ## Level art
+
+<i>For explanation purposes we are going to show here animated gifs of how the level looks like, if you want to see all the layers that integrated makes the map you can check them here: https://github.com/JBGelsenorJ/Proyecto1-Citm/tree/Wiki_Assets/Source/Sprites/Stage%20Sprites </i>
+ > Note: If you wonder why the levels are split in layers is because of the animations and the parallax effect, in this game for example when you jump the background and the front move at different speeds so for replicating this effect we have to keep them separated until development 
+
+### 1. Pao Pao Cafe
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/levels/1%20Pao%20Pao%20Cafe%20(Richard).gif">
+
+This cafe is owned by Richard Meyers so is obvious that you'll fight him here, this is usually the place where Duck King like to go to get a drink. The aesthetic kinda reminds to a kung fu movie scene. 
+
+### 2. Sound Beach 
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/levels/2%20Sound%20Beach%20(Michael).gif">
+
+On this level you fight versus Michael Max the ex-professional boxer.
+
+### 3. Howard Arena
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/levels/3%20Howard%20Arena%20(Tung).gif">
+
+
+On this level you fight versus Tung Fu Rue, the former master of Terry and Andy. Depending of the round you are fighting it is raining.
+
+### 4. The west subway:
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/levels/4%20The%20West%20Subway%20(Duck).gif">
+
+
+Here you face Duck King and exceptionaly if you want a fight Player vs Player this will be the map automatically assigned.
+
+### 5. Happy Park
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/levels/5%20Happy%20Park%20(Hwa).gif">
+
+This is the place of the fight versus Hwa Jai.
+
+### 6. Dream Amusement Park
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/levels/6%20Dream%20Amusement%20Park%20(Raiden).gif">
+
+Here it tooks place the fight versus Raiden.
+
+### 7. South Town Village
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/levels/7%20South%20Town%20Village%20(Billy).gif">
+
+Here you face Billy Kane, is an obvious homage to the Golden Gate Bridge.
+
+### 8. Geese building
+
+<img src="https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Wiki%20Images/levels/8%20Geese%20Building%20(Geese).gif">
+
+Level of the final fight versus Geese Howard.
 
 ## Additional art
 
