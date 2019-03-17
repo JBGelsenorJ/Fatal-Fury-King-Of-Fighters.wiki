@@ -268,20 +268,20 @@ In Billy's strong special, he uses his staff to vault toward you and boot you in
 ![](https://raw.githubusercontent.com/JBGelsenorJ/Proyecto1-Citm/Wiki_Assets/Wiki%20Images/terry-vs-geese.png)
 
 **_Fighting style:_**
-Here he is, the final boss. He doesn't look too bad; he's a moderately sized blonde man in a gi and hakama pants.  In addition, he only has two special moves...but let me tell you right now, they are more than enough to get the job done.
+Here he is, the final boss. He doesn't look too bad; he's a moderately sized blonde man traditional japanese clothes.  In addition, he only has two special moves...but let me tell you right now, they are more than enough to get the job done.
 
 **_Strength:_**
-The Reppuken, Geese's projectile attack.  It looks just like Terry's Power Wave, except it's blue in color, much faster, travels the entire length of the screen, and does somewhere around 40% damage!  Geese can only have one Reppuken onscreen at a time, but they are so fast.  The move has absolutely zero recovery time; if you try to jump over it and boot Geese in the head, you are liable to meet the Ateminage, Geese's second special move.
+The Reppuken, Geese's projectile attack. It looks just like Terry's Power Wave, except it's blue in color, much faster, travels the entire length of the screen, and does somewhere around 40% of you healt as damage.  Geese can only have one Reppuken onscreen at the time, but they are so fast.
 
 The infuriating Ateminage is Geese's all purpose counter. You'll be tossing a move at Geese, any move at all other than a fireball or a throw, and suddenly you will freeze for a second and Geese will throw you for heavy damage.  That's it, that's all there is to the move.
 
 **_Weakness:_**
-The major rule when fighting Geese is DEFENSE, Never jump at him. Stand your ground and stay on full alert at all times, ready to block at the drop of hat.  With Geese, you must choose your moment to strike very carefully.
+The best way to beat this character is to play defensive until you se an opening, don't go greedy or agressive just stay calm and wait.
 
-There are basically two ways to deal with Geese, and both of them require careful timing.  The best method is to cautiously approach him, still ready to block at any moment, and throw him. When you get close enough, he will typically try for a spinning kick, but you can usually get the throw in beforehand.  Don't use any regular moves or specials, as Geese is too likely to use the Ateminage on you.
+There are basically two ways to deal with Geese, and both of them require careful timing.  The best method is to cautiously approach him, still ready to block at any moment, and throw him. Try not to use any regular moves or specials, as Geese is too likely block them.
   
-Your best bet is to just stand there and block.  Although a blocked Reppuken takes off about 5% damage. Eventually Geese will get tired of Reppukens and try some of 
-his other moves.
+Your best bet is to just stand there and block. Eventually Geese will get tired of Reppukens 
+and try some of his other moves.
 
 You can get an easy throw on Geese if he tries to hit you with a jump kick.  Blocking the move leaves you in perfect throw range almost every time.
 If Geese starts walking backwards as you approach him, he's yours.  March right up to him and throw him down hard.
@@ -290,11 +290,9 @@ If Geese starts walking backwards as you approach him, he's yours.  March right 
 
 ### Gameplay Mechanics
 
-The gameplay follows the typical fighting games mechanic. The player fights against an opponent in the best matches in two out of three rounds. The video game controls consist of an eight-way command (Joystick) and three attack buttons: hit (A), kick (B) and throw (C). Each of the playable characters has special techniques and combos that you can do entering specific commands in combination with the command and buttons.
+The gameplay follows the typical fighting games mechanic. The player fights against an opponent in the best matches in two out of three rounds. The game controls consists in a Joystick and three attack buttons: hit (A), kick (B) and throw (C). Each one of the playable characters has special techniques and combos that you can do entering specific commands in an specific order and combination.
 
-The new implemented mechanic of Fatal Fury was the addition of battles of two lines. Many stages presented two rows, a bottom row and a foreground row. Players can switch between rows at any time other than single player mode, where they have to wait for the CPU opponent to change the rows before they can do so in almost every stage. However, the player is not obligated to do so.
-
-When a second player joins during the middle of a player's fight, instead of postponing the current battle for a match between the two players, the game will cause both players to join the current CPU opponent in a game of two against one. in a fight before his battle takes place. Each round have different background, as the rounds are passed, the weather changes and the it is getting dark.
+When a second player joins during the middle of the first player's fight, instead of postponing the current battle for a match between the two players, the game will cause both players to join the current CPU opponent in a game of two against one. In some of the maps each round has different background: the weather changes and it usually gets darker.
 
 Some of the enemie characters have battle transformation, when that enemies have low HP (Health Points) they have a power-up. For example, Tung becomes bigger and stronger, Hwa drinking an unknown substance becomes faster and obtains a new technique.
 
