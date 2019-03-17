@@ -1,5 +1,5 @@
 # Audio
-
+[Source Files Link](https://github.com/JBGelsenorJ/Proyecto1-Citm/tree/Wiki_Assets/Source/Sound): *Contains Music and SFX Individually*
 ## Content
 <ul>
 <li><a href="#music">Music</a></li>
@@ -33,11 +33,78 @@
 |*Win/Lose Records*|[Fatal Fury: King of Fighters - Battle Records](https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/Sound/MUSIC%5BOGG%5D/Fatal%20Fury%20King%20of%20Fighters%20-%20Battle%20Records.ogg)|![Record Screen](https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/36.Ranking_List/fatfury1667.png)|
 |*Game Over Screen*|[Fatal Fury: King of Fighters - Continue Game Over](https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/Sound/MUSIC%5BOGG%5D/Fatal%20Fury%20King%20of%20Fighters%20-%20Continue-Game%20Over.ogg)|![Insert Coin Continue Game Over](https://github.com/JBGelsenorJ/Proyecto1-Citm/blob/Wiki_Assets/Source/UI/37.Game_Over/fatfury1672.png)|
 ## FX
-
+[SFX Main Folder](https://github.com/JBGelsenorJ/Proyecto1-Citm/tree/Wiki_Assets/Source/Sound/FX%5BWAV%5D)
+<blockquote>The FX have been extracted from Fatal Fury: King of Fighters Rom, using the following software:
 <ul>
-<li>Voices</li>
+<li>Winkawaks</li>
+<li>Cube Media Player</li>
+<li>Quicktime Player</li>
+<li>Adobe Audition</li>
+</ul> </blockquote>
 
-<li>FX</li>
+
+-**Voices**  
+*In all the following effects a presenter only names the title named in the effect:*   
+***FX_AndyAndJoeVsVoicewav***.  
+***FX_AndyAndTerryVsVoice***.  
+***FX_AndyBogardVoice***.  
+***FX_BillyKaneVoice***.  
+***FX_BonusAreaVoice***.  
+***FX_DuckKingVoice***.  
+***FX_EvilLaugh***.  
+***FX_FightVoice***.  
+***FX_FinalRoundVoice***.  
+***FX_GeeseScreamFall***.  
+***FX_HwaJaiVoice***.  
+***FX_JoeAndAndyVsVoice***.  
+***FX_JoeAndTerryVsVoice***.  
+***FX_JoeHigashiVoice***.  
+***FX_MichaelMaxVoice***.  
+***FX_OhGodVoice***.  
+***FX_ReadyVoice***.  
+***FX_RichardMeyerVoice***.  
+***FX_TerryAndAndyVs***.  
+***FX_TerryAndJoeVsVoice***.  
+***FX_TerryBogardVoice***.  
+***FX_TungFuRueVoice***.  
+***FX_VersusVoice***.  
+***FX_YouLoseVoice***.  
+***Special Attacks**  
+***FX_BurnKnuckleAttackTerryBogardVoice***.  
+***FX_HishokenAttackAndyBogardVoice***.  
+***FX_HurricaneUpAttackJoeHigashiVoice***.  
+***FX_PowerWaveAttackTerryBogardVoice***.  
+***FX_RepukkenAttackGeeseVoice***.  
+***FX_SlashKickAttackJoeHigashiVoice***.  
+
+***
+
+-**FX**
+  
+***FX_Bonus***: Starts when you get a Bonus.  
+***FX_BonusCoins*** : Starts when you win a combat.  
+***FX_BonusLose***: Starts when you lose a Bonus Stage.  
+***FX_BonusStage***: Starts when you are in a Bonus Stage or choosing Difficulty.  
+***FX_BonusWin***: Starts when you win a Bonus Stage.  
+***FX_ChooseSelection***: Starts when you make a selection.  
+***FX_ClockCountdown***: Starts when combat is going to finish because you are out of time.  
+***FX_CoinCountdown***: Starts when you lose and need to insert more coins to continue playing.  
+***FX_ContinueGame***: Starts when you lose and the game ask's player if you want continue playing.  
+***FX_Perfect***: Starts when you win a round without getting any damage.  
+***FX_Score***: Starts with score screen when combat is finished.  
+***FX_SelectHover***: Starts every time you hover a selectable sprite.  
+***FX_StageClear***: Starts when you overcome a stage.  
+***FX_Timeout***: Starts when the combat time has ended.  
+***FX_TrainLeftToRight***: Starts when a train appears in scene.  
+***FX_TrainRightToLeft***: Same as before but only change de original sound from Right to Left.  
+***FX_WinnerScreen***: Starts when you win a combat.  
+***FX_audience***: Starts in stage's that have audience present watching the combat.  
+* **Fall Unknow Files**   
+*FX_Fall*.  
+*FX_Fall2*.  
+*FX_Fall3*.  
+*FX_Fall4*.  
+*FX_Fall5*.  
 </ul>
 
 <blockquote>
